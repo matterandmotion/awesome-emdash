@@ -103,32 +103,32 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 
 *The main official sites, code, and packages.*
 
-- [Website](https://emdashcms.com/) - Official EmDash homepage and product highlights, itself built with EmDash. ([Source Code](https://github.com/emdash-cms/emdashcms.com))
-- [Documentation](https://docs.emdashcms.com/) - Comprehensive documentation, API references, and guides.
-- [Documentation Index (`llms.txt`)](https://docs.emdashcms.com/llms.txt) - Machine-readable documentation index optimized for AI agents and LLMs.
-- [GitHub Monorepo](https://github.com/emdash-cms/emdash) - Core monorepo containing the engine, admin UI, official plugins, and CLI.
-- [npm Organization](https://www.npmjs.com/org/emdash-cms) - Official npm packages (`@emdash-cms/*`).
-- [Plugin Registry & Store](https://plugins.emdashcms.com/) - Official registry browser for finding and installing plugins.
-- [EmDash Blog](https://emdashcms.com/blog) - Official release announcements, deep dives, and architectural tutorials.
-- [EmDash on Cloudflare Workers (Cloudflare Docs)](https://developers.cloudflare.com/workers/framework-guides/web-apps/emdash/) - Cloudflare's official Workers framework guide for creating and deploying an EmDash site from the starter template (updated Nov 5, 2026).
+- [Website](https://emdashcms.com/) - EmDash's homepage, itself built with EmDash. ([Source Code](https://github.com/emdash-cms/emdashcms.com))
+- [Documentation](https://docs.emdashcms.com/) - Guides, concepts, and reference for building and running EmDash sites.
+- [Documentation Index (`llms.txt`)](https://docs.emdashcms.com/llms.txt) - The documentation index in a plain-text format AI agents can read, so your agent can find the right pages.
+- [GitHub Monorepo](https://github.com/emdash-cms/emdash) - Source code for EmDash itself: the core, admin panel, official plugins, and CLI.
+- [npm Organization](https://www.npmjs.com/org/emdash-cms) - Every official package (`@emdash-cms/*`).
+- [Plugin Registry & Store](https://plugins.emdashcms.com/) - The official plugin directory. Browse plugins here and install them from your admin panel.
+- [EmDash Blog](https://emdashcms.com/blog) - Release notes and technical posts from the EmDash team.
+- [EmDash on Cloudflare Workers (Cloudflare Docs)](https://developers.cloudflare.com/workers/framework-guides/web-apps/emdash/) - Cloudflare's own guide to creating an EmDash site from the starter template and deploying it to Workers.
 
 ### Official Guides & How-Tos
 
 *Official step-by-step guides for common tasks.*
 
-- [Upgrade to EmDash 1.0](https://docs.emdashcms.com/upgrade-to-v1/) - Official migration guide covering removed `0.x` APIs, `cacheCloudflare()`, `emdash/internal/` entrypoints, and capability renames.
-- [Update EmDash (`upgrade-emdash`)](https://docs.emdashcms.com/deployment/updating/) - Operator guide for upgrading `emdash` and `@emdash-cms/*` packages using `npx upgrade-emdash@latest` and `.emdash/UPGRADE.md` agent work orders.
-- [Move to a New Domain](https://docs.emdashcms.com/guides/change-domain/) - Step-by-step guide to migrating an EmDash site to a new domain from the admin while preserving passkey sign-in and updating canonicals/sitemaps.
-- [Internationalization (i18n)](https://docs.emdashcms.com/guides/internationalization/) - Official guide to configuring multi-locale collections, translated content entries, and localized admin bundles (`admin.locales`).
-- [Atmosphere Login](https://docs.emdashcms.com/guides/atmosphere-auth/) - Configuring decentralized AT Protocol / Atmosphere account authentication in EmDash.
-- [x402 Payments](https://docs.emdashcms.com/guides/x402-payments/) - Official guide to monetizing content and agentic endpoints with HTTP 402 payment requirements.
-- [Block Kit](https://docs.emdashcms.com/plugins/creating-plugins/block-kit/) - Reference for building declarative admin UI pages, forms, and dashboard widgets inside sandboxed plugins.
-- [Automated Plugin Releases](https://docs.emdashcms.com/plugins/creating-plugins/delegated-releases/) - Setting up delegated AT Protocol package profiles and GitHub Actions workflows with `emdash-plugin release setup`.
-- [Migrating to the Plugin CLI](https://docs.emdashcms.com/plugins/creating-plugins/migrating-to-the-cli/) - Guide for migrating sandboxed plugins to `@emdash-cms/plugin-cli`, `emdash-plugin.jsonc`, and the `SandboxedPlugin` type.
-- [Upgrading Plugins on Your Site](https://docs.emdashcms.com/plugins/upgrading-sites/) - Operator instructions for updating first-party and third-party plugins to the 1.x default-export convention.
-- [AI Search Plugin](https://docs.emdashcms.com/plugins/ai-search/) - Official guide to adding Cloudflare AI Search to an EmDash site with the first-party AI Search plugin.
-- [Route Caching](https://docs.emdashcms.com/deployment/route-caching/) - Caching rendered pages with Astro route caching, with EmDash invalidating them by tag when content changes.
-- [Google AdSense](https://docs.emdashcms.com/guides/google-adsense/) - Adding AdSense verification, ad scripts, and a root `ads.txt` file to an EmDash site.
+- [Upgrade to EmDash 1.0](https://docs.emdashcms.com/upgrade-to-v1/) - What changed in 1.0 and how to update a 0.x site: removed APIs, new entry points, and renamed capabilities.
+- [Update EmDash (`upgrade-emdash`)](https://docs.emdashcms.com/deployment/updating/) - Keep a site up to date: `npx upgrade-emdash@latest` updates the packages and writes an upgrade checklist for you or your agent.
+- [Move to a New Domain](https://docs.emdashcms.com/guides/change-domain/) - Move a site to a new domain from the admin without breaking passkey sign-in, and update canonical URLs and sitemaps.
+- [Internationalization (i18n)](https://docs.emdashcms.com/guides/internationalization/) - Run a site in several languages, with translated entries and a translated admin panel.
+- [Atmosphere Login](https://docs.emdashcms.com/guides/atmosphere-auth/) - Let people sign in with their Bluesky or other AT Protocol (Atmosphere) account.
+- [x402 Payments](https://docs.emdashcms.com/guides/x402-payments/) - Charge for content or API calls with HTTP 402 payments, including payments made by AI agents.
+- [Block Kit](https://docs.emdashcms.com/plugins/creating-plugins/block-kit/) - Build admin pages, forms, and dashboard widgets for sandboxed plugins from declarative blocks.
+- [Automated Plugin Releases](https://docs.emdashcms.com/plugins/creating-plugins/delegated-releases/) - Publish plugin releases to the registry automatically from GitHub Actions with `emdash-plugin release setup`.
+- [Migrating to the Plugin CLI](https://docs.emdashcms.com/plugins/creating-plugins/migrating-to-the-cli/) - Move a sandboxed plugin to the plugin CLI (`@emdash-cms/plugin-cli`) and its `emdash-plugin.jsonc` manifest.
+- [Upgrading Plugins on Your Site](https://docs.emdashcms.com/plugins/upgrading-sites/) - Update the official and third-party plugins on a site to the format EmDash 1.x expects.
+- [AI Search Plugin](https://docs.emdashcms.com/plugins/ai-search/) - Add AI-powered search to a site with Cloudflare AI Search and the official AI Search plugin.
+- [Route Caching](https://docs.emdashcms.com/deployment/route-caching/) - Cache rendered pages for speed. EmDash clears the affected pages automatically when content changes.
+- [Google AdSense](https://docs.emdashcms.com/guides/google-adsense/) - Show AdSense ads: site verification, ad scripts, and the `ads.txt` file.
 
 ---
 
@@ -136,26 +136,26 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 
 *Real sites running on EmDash. Many have public source code you can learn from.*
 
-- [balasto](https://github.com/vladyn/balasto) - B2B website built with EmDash and Astro (source only; the live demo is currently offline).
-- [biancafiore.me](https://biancafiore.me) - Portfolio and blog of content writer Bianca Fiore running Astro SSR on Cloudflare Workers with EmDash CMS, Turso, Drizzle ORM, and Resend. ([Source Code](https://github.com/fbuireu/biancafiore))
-- [blog.melvinjonesrepol.com](https://blog.melvinjonesrepol.com) - Minimal personal engineering blog built with EmDash and deployed on Cloudflare Workers with D1 and R2. ([Source Code](https://github.com/mrepol742/blog))
-- [By the Boys Bakery](https://github.com/jamesqquick/by-the-boys-bakery) - Production micro-bakery storefront built with Astro, EmDash CMS, Tailwind v4, and shadcn on Cloudflare.
-- [The Cloudflare Blog](https://blog.cloudflare.com/) - Cloudflare’s global engineering and corporate blog. Migrated to EmDash ahead of Agents Week, serving millions of pageviews globally via Cloudflare Workers and D1.
-- [Empress](https://tryempress.dev) - Platform for multi-brand entities managing a fleet of EmDash sites with natural language or a conventional CMS admin panel.
-- [engineerlab.jp](https://www.engineerlab.jp) - Japanese engineering blog running Astro SSR + EmDash with PostgreSQL, deployed via Helm on Kubernetes (K3s). ([Source Code](https://github.com/al17091/blog-emdash))
-- [hytech3](https://github.com/hyrorre/hytech3) - Personal tech blog built on the Cloudflare Workers blog template.
-- [jbolabs/sites](https://github.com/jbolabs/sites) - Client marketing sites built with Astro and EmDash on Cloudflare Workers, deployed with Alchemy.
-- [malaysiangeek.com](https://malaysiangeek.com/) - Malaysian technology blog (hardware reviews, tutorials, DIY builds) running on EmDash. ([Source Code](https://github.com/NexzoDev/malaysiangeek-blog))
-- [modern-emdash-cms](https://github.com/EngDawood/modern-emdash-cms) - Bilingual Arabic/English portfolio on EmDash, Cloudflare Workers, and the built-in MCP server.
-- [okinako.dev](https://okinako.dev) - Japanese developer blog on EmDash, by the author of the `emdash-blog-ja` template and the publish-notify plugin.
-- [seanbehan.ca](https://seanbehan.ca) - Personal developer website and blog built with Astro, TypeScript, and EmDash CMS. ([Source Code](https://github.com/codebam/seanbehan.ca))
-- [serhiichernenko.com/blog](https://serhiichernenko.com/blog) - Personal portfolio blog powered by EmDash. ([Source Code](https://github.com/serhii-chernenko/portfolio-blog))
-- [sk-personal-website](https://github.com/therealsamyak/sk-personal-website) - Developer portfolio and blog powered by EmDash.
-- [suntory-n-water.com](https://suntory-n-water.com) - Personal tech blog powered by EmDash CMS and Astro. ([Source Code](https://github.com/Suntory-N-Water/sui-blog))
-- [theweekendprojects.com](https://theweekendprojects.com) - Official site and blog for The Weekend Projects running on EmDash CMS, Astro, and Cloudflare Workers. ([Source Code](https://github.com/theweekendprojects/landing-page))
-- [Tony Ciencia](https://github.com/tinychef/tonyciencia-blog) - Official bilingual science and editorial blog running on Astro 6 + EmDash CMS + Cloudflare Workers.
-- [v5.satooru.me](https://github.com/SatooRu65536/v5.satooru.me) - Personal profile site built on the official EmDash Cloudflare portfolio template (source only; the live domain is currently offline).
-- [yansir-repo/emdash-blog](https://github.com/yansir-repo/emdash-blog) - Chinese B2B-inquiry blog migrated from Next.js to EmDash on Astro and Cloudflare.
+- [balasto](https://github.com/vladyn/balasto) - B2B company website. Source only; the live demo is offline.
+- [biancafiore.me](https://biancafiore.me) - Portfolio and blog of content writer Bianca Fiore, on Cloudflare Workers with Turso and Resend. ([Source Code](https://github.com/fbuireu/biancafiore))
+- [blog.melvinjonesrepol.com](https://blog.melvinjonesrepol.com) - Minimal personal engineering blog on Cloudflare Workers, D1, and R2. ([Source Code](https://github.com/mrepol742/blog))
+- [By the Boys Bakery](https://github.com/jamesqquick/by-the-boys-bakery) - Storefront for a micro-bakery by James Q Quick, built with Tailwind and shadcn on Cloudflare.
+- [The Cloudflare Blog](https://blog.cloudflare.com/) - Cloudflare's engineering and company blog. It moved to EmDash ahead of Agents Week and serves millions of pageviews on Workers and D1.
+- [Empress](https://tryempress.dev) - Service for running many EmDash sites across several brands, managed by chat or from a regular admin panel.
+- [engineerlab.jp](https://www.engineerlab.jp) - Japanese engineering blog running EmDash with PostgreSQL on Kubernetes. ([Source Code](https://github.com/al17091/blog-emdash))
+- [hytech3](https://github.com/hyrorre/hytech3) - Personal tech blog built from the Cloudflare Workers blog template.
+- [jbolabs/sites](https://github.com/jbolabs/sites) - Client marketing sites on Cloudflare Workers, deployed with Alchemy.
+- [malaysiangeek.com](https://malaysiangeek.com/) - Malaysian tech blog with hardware reviews, tutorials, and DIY builds. ([Source Code](https://github.com/NexzoDev/malaysiangeek-blog))
+- [modern-emdash-cms](https://github.com/EngDawood/modern-emdash-cms) - Bilingual Arabic and English portfolio on Cloudflare Workers that uses EmDash's built-in MCP server.
+- [okinako.dev](https://okinako.dev) - Japanese developer blog by the author of the `emdash-blog-ja` template and the Publish Notify plugin.
+- [seanbehan.ca](https://seanbehan.ca) - Personal developer website and blog. ([Source Code](https://github.com/codebam/seanbehan.ca))
+- [serhiichernenko.com/blog](https://serhiichernenko.com/blog) - Personal portfolio and blog. ([Source Code](https://github.com/serhii-chernenko/portfolio-blog))
+- [sk-personal-website](https://github.com/therealsamyak/sk-personal-website) - Developer portfolio and blog.
+- [suntory-n-water.com](https://suntory-n-water.com) - Personal tech blog. ([Source Code](https://github.com/Suntory-N-Water/sui-blog))
+- [theweekendprojects.com](https://theweekendprojects.com) - Site and blog of The Weekend Projects, on Cloudflare Workers. ([Source Code](https://github.com/theweekendprojects/landing-page))
+- [Tony Ciencia](https://github.com/tinychef/tonyciencia-blog) - Bilingual science and editorial blog on Cloudflare Workers.
+- [v5.satooru.me](https://github.com/SatooRu65536/v5.satooru.me) - Personal profile site built from the official portfolio template. Source only; the live site is offline.
+- [yansir-repo/emdash-blog](https://github.com/yansir-repo/emdash-blog) - Chinese B2B inquiry blog, moved from Next.js to EmDash on Cloudflare.
 
 ---
 
@@ -167,58 +167,58 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 
 *Templates from the EmDash team, most in both a Node.js (SQLite) and a Cloudflare version.* Maintained in the [emdash-cms/emdash](https://github.com/emdash-cms/emdash/tree/main/templates) monorepo and mirrored at [emdash-cms/templates](https://github.com/emdash-cms/templates):
 
-- [blog](https://github.com/emdash-cms/emdash/tree/main/templates/blog) - Editorial blog template with categories, tags, author bylines, FTS search, and RSS (Node.js/SQLite).
-- [blog-cloudflare](https://github.com/emdash-cms/emdash/tree/main/templates/blog-cloudflare) - Edge-native editorial blog running on Cloudflare Workers, D1, and R2.
-- [marketing](https://github.com/emdash-cms/emdash/tree/main/templates/marketing) - Product marketing site with hero sections, feature grids, pricing tiers, and contact forms (Node.js/SQLite).
-- [marketing-cloudflare](https://github.com/emdash-cms/emdash/tree/main/templates/marketing-cloudflare) - High-concurrency edge marketing starter on Cloudflare Workers and D1.
-- [portfolio](https://github.com/emdash-cms/emdash/tree/main/templates/portfolio) - Showcase template for designers and developers with project galleries (Node.js/SQLite).
-- [portfolio-cloudflare](https://github.com/emdash-cms/emdash/tree/main/templates/portfolio-cloudflare) - Edge portfolio template optimized for fast image delivery via Cloudflare R2.
-- [starter](https://github.com/emdash-cms/emdash/tree/main/templates/starter) - Clean starter template with a curated seed dataset for rapid prototyping (Node.js/SQLite).
-- [starter-cloudflare](https://github.com/emdash-cms/emdash/tree/main/templates/starter-cloudflare) - Minimal starter configured for Cloudflare Workers, D1 database, and R2 storage bindings.
-- [blank](https://github.com/emdash-cms/emdash/tree/main/templates/blank) - Barebones boilerplate with EmDash core and Astro server configuration.
+- [blog](https://github.com/emdash-cms/emdash/tree/main/templates/blog) - Editorial site with categories, tags, author bylines, search, and RSS. Runs on Node.js with SQLite.
+- [blog-cloudflare](https://github.com/emdash-cms/emdash/tree/main/templates/blog-cloudflare) - The blog template, set up for Cloudflare Workers, D1, and R2.
+- [marketing](https://github.com/emdash-cms/emdash/tree/main/templates/marketing) - Product marketing site with hero sections, feature grids, pricing tiers, and a contact form. Runs on Node.js with SQLite.
+- [marketing-cloudflare](https://github.com/emdash-cms/emdash/tree/main/templates/marketing-cloudflare) - The marketing template, set up for Cloudflare Workers and D1.
+- [portfolio](https://github.com/emdash-cms/emdash/tree/main/templates/portfolio) - Showcase site for designers and developers, with project galleries. Runs on Node.js with SQLite.
+- [portfolio-cloudflare](https://github.com/emdash-cms/emdash/tree/main/templates/portfolio-cloudflare) - The portfolio template, set up for Cloudflare, with images served from R2.
+- [starter](https://github.com/emdash-cms/emdash/tree/main/templates/starter) - General-purpose starting point with sample content to explore. Runs on Node.js with SQLite.
+- [starter-cloudflare](https://github.com/emdash-cms/emdash/tree/main/templates/starter-cloudflare) - The starter template, set up for Cloudflare Workers, D1, and R2.
+- [blank](https://github.com/emdash-cms/emdash/tree/main/templates/blank) - An empty project with just EmDash and the Astro configuration, for building from scratch.
 
 ### Community Themes
 
 *Designs built for a particular kind of site: blogs, publications, restaurants, shops, portfolios, and more.*
 
-- [Bravada for Astro](https://github.com/vhscom/emdash-theme-bravada) - Astro + EmDash port of Cryout Creations' popular Bravada magazine and editorial WordPress theme. *Pre-1.0*
-- [DashCommerce Starter](https://github.com/emdashCommerce/starter) - Official Astro + EmDash e-commerce storefront starter template for `@dashcommerce/core`. ([Live Demo](https://demo.dashcommerce.dev))
+- [Bravada for Astro](https://github.com/vhscom/emdash-theme-bravada) - Magazine and editorial theme, ported from Cryout Creations' Bravada theme for WordPress. *Pre-1.0*
+- [DashCommerce Starter](https://github.com/emdashCommerce/starter) - Online store template for the DashCommerce plugin. ([Live Demo](https://demo.dashcommerce.dev))
 - [DinkusKit Marketing Starter](https://github.com/dinkuskit/template-marketing) - Marketing site starter, built with Astro.
 - [DinkusKit Services Starter](https://github.com/dinkuskit/template-services) - Starter site for a services business, built with Astro.
 - [DinkusKit Store Starter](https://github.com/dinkuskit/template-store) - Online store starter with content blocks and DinkusKit Commerce, built with Astro.
-- [emdash-blog-ja](https://github.com/okinako-chan/emdash-blog-ja) - Blog template optimized for writing in Japanese, on Cloudflare Workers.
-- [emdash-cms-template (Hyasynth)](https://github.com/hyasynth-ai/emdash-cms-template) - Cloudflare starter combining a block-based marketing site with a full blog at `/blog` on one shared database.
-- [emdash-heroui-blog](https://github.com/alfariesh/emdash-heroui-blog) - Blog theme built on EmDash, HeroUI, and Tailwind v4, running on Workers with D1 and R2. ([Live Demo](https://emdash.alfariesh.ai.id))
-- [emdash_property_web_builder](https://github.com/RealEstateWebTools/emdash_property_web_builder) - Real estate website builder and property catalog CMS template.
-- [emdash-templates by Majestic Labs](https://github.com/majesticlabs-dev/emdash-templates) - Collection of modern starter templates for business and agency sites.
-- [emdash-theme-mainstreet](https://github.com/ecropolis/emdash-theme-mainstreet) - Service-business theme with services, pricing, team, hours, booking CTAs, and the no-code Compass Customizer. *Pre-1.0*
-- [emdash-theme-omarchy](https://github.com/siygle/emdash-theme-omarchy) - Omarchy-inspired blog theme for EmDash featuring Hyprland tiling window aesthetics, a Waybar top bar, and Omarchy color palettes.
-- [emdash-theme-supper](https://github.com/ecropolis/emdash-theme-supper) - Restaurant theme with structured menus, dietary flags, hours, gallery, reviews, and reservation CTAs. *Pre-1.0*
-- [Holly Template](https://github.com/Whitney-Bateson-Digital-Strategy/Template_Holly-Astro-EmDash_Websites) - Agency website template built on Astro and EmDash.
-- [Kexi](https://github.com/AK-103U/kexi) - Modern Cloudflare-native blog theme built on Astro and EmDash (Chinese-language docs).
-- [Lexington Themes](https://lexingtonthemes.com/templates/astro-emdash-templates) - 44 polished Astro themes with EmDash variants, complete with reusable components and built-in content collections. *Paid · Closed source*
-- [Masthead](https://github.com/ondelva/astro-theme-masthead) - Newspaper-style publication and editorial news theme for EmDash and Astro (MIT). *Pre-1.0*
-- [mise](https://github.com/mo3moha/mise) - Reservation and booking starter built on Astro + Cloudflare Workers + D1, with full internationalization (i18n) and automated email flows. *Inactive*
-- [MyTimeline](https://github.com/RieTamura/emdash-theme-mytimeline) - Timeline-style theme merging blog posts, portfolio works, Bluesky, and RSS into one feed.
-- [Persona Bio](https://github.com/ahmetcigsar/emdash-theme-persona-bio) - Personal profile, portfolio, and micro-blogging theme for creators (MIT). *Pre-1.0*
-- [star-lite-docs](https://github.com/gruntlord5/star-lite-docs) - Starlight-style technical documentation experience powered by EmDash collections with visual in-browser editing. *Pre-1.0 · Inactive*
-- [terrasuite-emdash](https://github.com/havenswift-hosting/terrasuite-emdash) - Estate agency and real-estate site template for EmDash featuring a property collection, fast filtered search, and agency landing pages. ([Live Demo](https://emdash.terrasuite.uk))
+- [emdash-blog-ja](https://github.com/okinako-chan/emdash-blog-ja) - Blog template for writing in Japanese, on Cloudflare Workers.
+- [emdash-cms-template (Hyasynth)](https://github.com/hyasynth-ai/emdash-cms-template) - Marketing site built from blocks plus a full blog at `/blog`, sharing one database on Cloudflare.
+- [emdash-heroui-blog](https://github.com/alfariesh/emdash-heroui-blog) - Blog theme built with HeroUI and Tailwind, on Cloudflare Workers with D1 and R2. ([Live Demo](https://emdash.alfariesh.ai.id))
+- [emdash_property_web_builder](https://github.com/RealEstateWebTools/emdash_property_web_builder) - Real estate website with a property catalog you manage in EmDash.
+- [emdash-templates by Majestic Labs](https://github.com/majesticlabs-dev/emdash-templates) - Starter templates for business and agency sites.
+- [emdash-theme-mainstreet](https://github.com/ecropolis/emdash-theme-mainstreet) - Theme for service businesses: services, pricing, team, opening hours, and booking buttons, with a no-code customizer. *Pre-1.0*
+- [emdash-theme-omarchy](https://github.com/siygle/emdash-theme-omarchy) - Blog theme styled after the Omarchy Linux desktop, with tiling windows, a top bar, and Omarchy color palettes.
+- [emdash-theme-supper](https://github.com/ecropolis/emdash-theme-supper) - Restaurant theme with menus, dietary labels, opening hours, a gallery, reviews, and reservation buttons. *Pre-1.0*
+- [Holly Template](https://github.com/Whitney-Bateson-Digital-Strategy/Template_Holly-Astro-EmDash_Websites) - Agency website template.
+- [Kexi](https://github.com/AK-103U/kexi) - Blog theme for Cloudflare. Its documentation is in Chinese.
+- [Lexington Themes](https://lexingtonthemes.com/templates/astro-emdash-templates) - 44 Astro themes with EmDash versions, each sold separately. *Paid · Closed source*
+- [Masthead](https://github.com/ondelva/astro-theme-masthead) - Newspaper-style theme for news and editorial sites. *Pre-1.0*
+- [mise](https://github.com/mo3moha/mise) - Booking and reservation site for hospitality businesses, in several languages, with automatic emails. *Inactive*
+- [MyTimeline](https://github.com/RieTamura/emdash-theme-mytimeline) - Theme that shows blog posts, portfolio work, Bluesky posts, and RSS feeds together in one timeline.
+- [Persona Bio](https://github.com/ahmetcigsar/emdash-theme-persona-bio) - Personal profile, portfolio, and micro-blog theme for creators. *Pre-1.0*
+- [star-lite-docs](https://github.com/gruntlord5/star-lite-docs) - Documentation site in the style of Starlight, with content stored in EmDash and edited in the browser. *Pre-1.0 · Inactive*
+- [terrasuite-emdash](https://github.com/havenswift-hosting/terrasuite-emdash) - Real estate agency template with property listings, filtered search, and agency landing pages. ([Live Demo](https://emdash.terrasuite.uk))
 
 ### Starter Kits & Theme Tools
 
 *Project setups for specific hosts and databases, plus tools for building and switching themes.*
 
-- [astro-cms (HappyMonkeyAI)](https://github.com/HappyMonkeyAI/astro-cms) - Agent-native, self-hosted CMS distribution on Astro and EmDash with a WordPress migration path.
-- [astro-emdash-libsql-r2-starter](https://github.com/milzamsz/astro-emdash-libsql-r2-starter) - Production-ready Astro + EmDash starter for Dokploy with native libSQL/Turso and Cloudflare R2 storage. *Pre-1.0*
-- [astro-emdash-local-workshop](https://github.com/pwlee-xyz/astro-emdash-local-workshop) - Local-first Astro and EmDash portfolio starter designed for workshops.
-- [astro-emdash-sqlite-r2-starter](https://github.com/milzamsz/astro-emdash-sqlite-r2-starter) - Self-hostable marketing, blog, and docs starter featuring SQLite + Cloudflare R2, typed Astro pages, FTS, and SEO. *Pre-1.0*
-- [Baseline](https://github.com/Vermeulen-Solutions/baseline) - Agent-first web starter for Astro and EmDash with a shared fluid design system and "Platform Profiles" for EmDash relational content.
-- [compose-cli](https://github.com/Compose-Project/compose-cli) - Command-line scaffolding tool for the Compose blank template.
-- [emdash-admin-theme-classic](https://github.com/marks-zyz/emdash-admin-theme-classic) - Classic `wp-admin` design token and layout geometry theme for the EmDash admin panel without core patching. ([npm](https://www.npmjs.com/package/emdash-admin-theme-classic))
-- [emdash-easy-setup](https://github.com/kwonq10/emdash-easy-setup) - Beginner-oriented Claude Code skill for trying EmDash locally on Windows (Japanese). *External account*
-- [emdash-railway](https://github.com/aimranov27/emdash-railway) - Railway deployment starter template for EmDash CMS backed by PostgreSQL, featuring a locked setup wizard and automated tested updates. *External account*
-- [emdash-template-switcher](https://github.com/pk1983/emdash-template-switcher) - Admin-switchable site templates using an interactive CLI.
-- [`@wptom/cms-emdash`](https://www.npmjs.com/package/@wptom/cms-emdash) - Content loader and seed generator mapping EmDash collections, fields, and block types to WPTom Astro templates.
+- [astro-cms (HappyMonkeyAI)](https://github.com/HappyMonkeyAI/astro-cms) - Self-hosted EmDash setup designed for AI agents, with a path for migrating from WordPress.
+- [astro-emdash-libsql-r2-starter](https://github.com/milzamsz/astro-emdash-libsql-r2-starter) - Project setup for self-hosting with Dokploy, using Turso (libSQL) for data and Cloudflare R2 for media. *Pre-1.0*
+- [astro-emdash-local-workshop](https://github.com/pwlee-xyz/astro-emdash-local-workshop) - Portfolio starter that runs entirely on your computer, made for workshops.
+- [astro-emdash-sqlite-r2-starter](https://github.com/milzamsz/astro-emdash-sqlite-r2-starter) - Self-hosted marketing, blog, and docs starter using SQLite and Cloudflare R2, with search and SEO built in. *Pre-1.0*
+- [Baseline](https://github.com/Vermeulen-Solutions/baseline) - Starter for building sites with AI agents, with a shared responsive design system and ready-made content structures.
+- [compose-cli](https://github.com/Compose-Project/compose-cli) - Command-line tool that sets up a new site from the Compose blank template.
+- [emdash-admin-theme-classic](https://github.com/marks-zyz/emdash-admin-theme-classic) - Makes the EmDash admin panel look like the classic WordPress admin, without changing core files. ([npm](https://www.npmjs.com/package/emdash-admin-theme-classic))
+- [emdash-easy-setup](https://github.com/kwonq10/emdash-easy-setup) - Claude Code skill that helps beginners try EmDash on a Windows computer. In Japanese. *External account*
+- [emdash-railway](https://github.com/aimranov27/emdash-railway) - Deploys EmDash to Railway with PostgreSQL, a locked setup wizard, and tested automatic updates. *External account*
+- [emdash-template-switcher](https://github.com/pk1983/emdash-template-switcher) - Switch the site's template from the admin, after setting the templates up with an interactive CLI.
+- [`@wptom/cms-emdash`](https://www.npmjs.com/package/@wptom/cms-emdash) - Connects WPTom's Astro templates to EmDash content and generates the seed data they need.
 
 ---
 
@@ -580,27 +580,27 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 *Official ways to connect AI assistants to your site and to the EmDash documentation.*
 
-- [EmDash Docs MCP Server](https://docs.emdashcms.com/docs-mcp/) - Official remote MCP server powered by Cloudflare AI Search over the complete EmDash documentation. Endpoint: `https://docs.emdashcms.com/mcp`.
-- [Built-In Site Content MCP Server](https://docs.emdashcms.com/reference/mcp-server/) - First-class site endpoint allowing AI assistants to query and manage collections, schemas, media, taxonomies, and menus. Endpoint: `/_emdash/api/mcp`.
-- [Official Agent Skills](https://github.com/emdash-cms/skills) - Repository of official agent skills for site scaffolding, plugin development, CLI automation, and WordPress migrations. ([Docs](https://docs.emdashcms.com/agent-skills/))
+- [EmDash Docs MCP Server](https://docs.emdashcms.com/docs-mcp/) - Lets AI assistants search the EmDash documentation. Endpoint: `https://docs.emdashcms.com/mcp`.
+- [Built-In Site Content MCP Server](https://docs.emdashcms.com/reference/mcp-server/) - Every site's built-in endpoint for AI assistants to read and manage content, schemas, media, taxonomies, and menus. Endpoint: `/_emdash/api/mcp`.
+- [Official Agent Skills](https://github.com/emdash-cms/skills) - Skills that teach AI coding agents to set up sites, build plugins, use the CLI, and migrate from WordPress. ([Docs](https://docs.emdashcms.com/agent-skills/))
 
 ### Agent Tools & Skills
 
 *Community skills, agents, and plugins that help AI work with EmDash sites.*
 
-- [ChangeWard](https://github.com/mirza-rizvi/ChangeWard) - Content integrity and change-monitoring plugin with MCP tools that logs modifications, monitors protected pages, and blocks rule-violating publishes.
-- [EdgeEver Sync (`@otscup.bsky.social/edgeever-sync`)](https://plugins.emdashcms.com/plugins/@otscup.bsky.social/edgeever-sync) - Synchronizes EdgeEver memos into EmDash blog posts over MCP. ([Source](https://github.com/otscup/edgeever-sync)) *Admin install · External account*
-- [emdash-akari](https://github.com/bnomei/emdash-akari) - Agent-focused discovery CLI for inspecting nested content structures and JSON models.
-- [emdash-claude-skills](https://github.com/EngDawood/emdash-claude-skills) - Claude skills and investigation agents for building Astro + Cloudflare sites with EmDash.
-- [EmDash Preflight (`@jammaru.com/preflight`)](https://plugins.emdashcms.com/plugins/@jammaru.com/preflight) - Enforces deterministic publishing policies across human editors, REST API, MCP, autonomous agents, and scheduled publishes. ([Source](https://github.com/jammaru/emdash-preflight)) *Admin install*
-- [emdash-skills](https://github.com/OziNetworkVN/emdash-skills) - Community skill library and agent workflows for building and maintaining EmDash with AI. *Inactive*
-- [emdash-vibe-editor](https://www.npmjs.com/package/emdash-vibe-editor) - Front-end "vibe editing" for EmDash: click text and images on the live site and edit them with AI.
-- [jdevalk/skills](https://github.com/jdevalk/skills) - Multi-agent skill bundle covering EmDash plugins, Astro integration, WordPress migration, and SEO.
-- [LLMs.txt Publisher (`@agenticecom.net/llms-txt`)](https://plugins.emdashcms.com/plugins/@agenticecom.net/llms-txt) - Sandboxed registry plugin that generates an `llms.txt` index and companion Markdown pages to help AI agents navigate published site content. *Admin install*
-- [lynx-emdash](https://github.com/realmag777/lynx-emdash) - Bulk content editor and AI-agent tools for EmDash.
-- [migrate-site-skill](https://github.com/Iceberg-Media/migrate-site-skill) - AI agent skill scaffold for converting legacy sites into Astro + EmDash.
-- [n8n-nodes-emdash](https://github.com/BlackSwampAI/n8n-nodes-emdash) - Community n8n nodes for automating publishing workflows and managing EmDash collections. ([npm](https://www.npmjs.com/package/@blackswampai/n8n-nodes-emdash))
-- [Tracy](https://github.com/TracyHQ/tracy) - AI agent that edits running EmDash, WordPress, and Joomla sites through natural language, with diff review and rollback. ([Website](https://tracy.ai)) *External account*
+- [ChangeWard](https://github.com/mirza-rizvi/ChangeWard) - Logs every content change, protects chosen pages, and blocks publishes that break your rules, with tools for AI agents.
+- [EdgeEver Sync (`@otscup.bsky.social/edgeever-sync`)](https://plugins.emdashcms.com/plugins/@otscup.bsky.social/edgeever-sync) - Turns EdgeEver memos into blog posts over MCP. ([Source](https://github.com/otscup/edgeever-sync)) *Admin install · External account*
+- [emdash-akari](https://github.com/bnomei/emdash-akari) - Command-line tool that lets AI agents explore a site's content structure and data.
+- [emdash-claude-skills](https://github.com/EngDawood/emdash-claude-skills) - Claude skills and helper agents for building EmDash sites on Cloudflare.
+- [EmDash Preflight (`@jammaru.com/preflight`)](https://plugins.emdashcms.com/plugins/@jammaru.com/preflight) - Applies the same publishing rules to everyone who publishes: editors, the REST API, MCP clients, AI agents, and scheduled posts. ([Source](https://github.com/jammaru/emdash-preflight)) *Admin install*
+- [emdash-skills](https://github.com/OziNetworkVN/emdash-skills) - Community skills and workflows for building and maintaining EmDash sites with AI. *Inactive*
+- [emdash-vibe-editor](https://www.npmjs.com/package/emdash-vibe-editor) - Edit your live site by clicking on text or images and telling AI what to change.
+- [jdevalk/skills](https://github.com/jdevalk/skills) - Agent skills covering EmDash plugins, Astro, WordPress migration, and SEO.
+- [LLMs.txt Publisher (`@agenticecom.net/llms-txt`)](https://plugins.emdashcms.com/plugins/@agenticecom.net/llms-txt) - Publishes an `llms.txt` index and Markdown copies of your pages, so AI agents can find and read your content. *Admin install*
+- [lynx-emdash](https://github.com/realmag777/lynx-emdash) - Bulk content editor with tools for AI agents.
+- [migrate-site-skill](https://github.com/Iceberg-Media/migrate-site-skill) - Agent skill for converting an existing site to EmDash.
+- [n8n-nodes-emdash](https://github.com/BlackSwampAI/n8n-nodes-emdash) - n8n nodes for automating publishing and managing collections. ([npm](https://www.npmjs.com/package/@blackswampai/n8n-nodes-emdash))
+- [Tracy](https://github.com/TracyHQ/tracy) - AI agent that edits live EmDash, WordPress, and Joomla sites from plain-language requests, with diff review and rollback. ([Website](https://tracy.ai)) *External account*
 
 ---
 
@@ -612,32 +612,32 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 *From the EmDash team.*
 
-- [EmDash CLI](https://docs.emdashcms.com/reference/cli/) - Official command-line utility for project scaffolding, schema migrations, and database seeding.
-- [`upgrade-emdash`](https://www.npmjs.com/package/upgrade-emdash) - Official CLI (`npx upgrade-emdash@latest`) that upgrades `emdash` and `@emdash-cms/*` dependencies, syncs agent skills, diffs core migrations, and generates an `.emdash/UPGRADE.md` work order for humans and coding agents.
-- [Plugin CLI](https://docs.emdashcms.com/plugins/creating-plugins/cli/) - Official `emdash-plugin` CLI for scaffolding (`init`), building, bundling, validating `emdash-plugin.jsonc` manifests, managing Atmosphere sessions, and publishing signed releases to the AT Protocol registry. ([npm](https://www.npmjs.com/package/@emdash-cms/plugin-cli))
-- [Registry Client](https://docs.emdashcms.com/plugins/registry-client/) - Client library for programmatic querying and resolution against the AT Protocol plugin registry.
-- [`@emdash-cms/registry-loader`](https://github.com/emdash-cms/emdash/tree/main/packages/registry-loader) - Astro live content loader for embedding plugin registry listings in any Astro site.
-- [`@emdash-cms/x402`](https://www.npmjs.com/package/@emdash-cms/x402) - Official HTTP 402 payment protocol handler for building agentic, paid-per-call API endpoints.
-- [`@emdash-cms/blocks`](https://www.npmjs.com/package/@emdash-cms/blocks) - Official declarative Block Kit SDK for building sandboxed plugin admin interfaces and widgets.
-- [`@emdash-cms/cloudflare`](https://www.npmjs.com/package/@emdash-cms/cloudflare) - Official Cloudflare runtime adapter providing D1 (with read-replica session bookmarks), R2, KV cache, and Dynamic Worker Loader sandbox bindings.
-- [emdash-bot](https://github.com/emdash-cms/emdash-bot) - Official service that authors EmDash issues and pull requests, built on Pi Durable and Cloudflare.
+- [EmDash CLI](https://docs.emdashcms.com/reference/cli/) - Command-line tool for creating projects, running schema migrations, and seeding the database.
+- [`upgrade-emdash`](https://www.npmjs.com/package/upgrade-emdash) - Upgrades a site's EmDash packages, syncs agent skills, and writes an `.emdash/UPGRADE.md` checklist for you or your agent. Run it with `npx upgrade-emdash@latest`.
+- [Plugin CLI](https://docs.emdashcms.com/plugins/creating-plugins/cli/) - The `emdash-plugin` command for creating, building, validating, and publishing plugins to the registry. ([npm](https://www.npmjs.com/package/@emdash-cms/plugin-cli))
+- [Registry Client](https://docs.emdashcms.com/plugins/registry-client/) - Library for searching the plugin registry and resolving plugins from code.
+- [`@emdash-cms/registry-loader`](https://github.com/emdash-cms/emdash/tree/main/packages/registry-loader) - Shows plugin registry listings on any Astro site as a live content collection.
+- [`@emdash-cms/x402`](https://www.npmjs.com/package/@emdash-cms/x402) - Adds HTTP 402 payments to API endpoints, so AI agents can pay per call.
+- [`@emdash-cms/blocks`](https://www.npmjs.com/package/@emdash-cms/blocks) - Block Kit SDK for building admin pages and widgets in sandboxed plugins.
+- [`@emdash-cms/cloudflare`](https://www.npmjs.com/package/@emdash-cms/cloudflare) - Connects EmDash to Cloudflare: the D1 database, R2 storage, KV cache, and the plugin sandbox.
+- [emdash-bot](https://github.com/emdash-cms/emdash-bot) - The service that writes EmDash's own issues and pull requests, built on Cloudflare.
 
 ### Community Developer Tools
 
 *Built by the community.*
 
 - [DrDustinEdwards/astro](https://github.com/DrDustinEdwards/astro) - Astro and EmDash packages, including Enarratio charts.
-- [emdash-8am](https://github.com/8amscott/emdash-8am) - 8AM Creative's toolkit with an admin plugin, Astro integration, shared components, and content sync.
-- [emdash-kit](https://github.com/xPonential-Labs/emdash-kit) - Shared Cloudflare Worker entry point, Astro configuration helpers, and content utilities for EmDash sites.
-- [emdash-multisite](https://github.com/theweekendprojects/emdash-multisite) - WordPress Multisite-style support: runs many sites from one Cloudflare Worker and one D1 database, with per-site isolation. ([npm](https://www.npmjs.com/package/emdash-multisite))
-- [emdash-platform-wfp](https://github.com/scottbuscemi/emdash-platform-wfp) - Multi-tenant prompt-to-site generator built on Cloudflare Workers for Platforms + EmDash.
-- [emdash-plugin-deploy-trigger](https://github.com/leCielEtoile/emdash-plugin-deploy-trigger) - Triggers Cloudflare Pages deploy hooks on a configurable schedule from EmDash.
-- [emdash-plugin-github-backup](https://github.com/dennisklappe/emdash-plugin-github-backup) - Backs up collection content to a GitHub repository on every edit for file-based Git versioning. *External account*
-- [emdash-render](https://github.com/awesomeem/emdash-render) - Direct D1 reader and Portable Text renderer for ultra-low latency edge consumption (Hono / Cloudflare Workers). *Inactive*
-- [emdash-run](https://github.com/joeblew999/emdash-run) - Fast local runner for EmDash development using `mise` and `pitchfork`.
-- [emdash-taki](https://github.com/bnomei/emdash-taki) - Head waterfall preloading and dynamic resource optimizations for Astro + Cloudflare.
-- [GitHub Sync (`@inari.diy/github-sync`)](https://plugins.emdashcms.com/plugins/@inari.diy/github-sync) - Bi-directional GitHub repository synchronization that commits EmDash content changes as Markdown and syncs `git push` updates back. ([Source](https://github.com/inaridiy/inaridiy.com)) *Admin install · External account*
-- [Sandboxed Plugin Example](https://github.com/azydeco/emdash-plugin-shell) - Reference native and sandboxed plugin builds to start new plugins from. *[Admin install](https://plugins.emdashcms.com/plugins/@azydeco.com/emdash-plugin-sandboxed-example)*
+- [emdash-8am](https://github.com/8amscott/emdash-8am) - 8AM Creative's toolkit: an admin plugin, an Astro integration, shared components, and content sync.
+- [emdash-kit](https://github.com/xPonential-Labs/emdash-kit) - Shared helpers for EmDash sites on Cloudflare: a Worker entry point, Astro configuration, and content utilities.
+- [emdash-multisite](https://github.com/theweekendprojects/emdash-multisite) - Runs many sites from one Cloudflare Worker and one D1 database, each kept separate, like WordPress Multisite. ([npm](https://www.npmjs.com/package/emdash-multisite))
+- [emdash-platform-wfp](https://github.com/scottbuscemi/emdash-platform-wfp) - Multi-tenant service that builds a site from a prompt, on Cloudflare Workers for Platforms.
+- [emdash-plugin-deploy-trigger](https://github.com/leCielEtoile/emdash-plugin-deploy-trigger) - Rebuilds a Cloudflare Pages site on a schedule by calling its deploy hook.
+- [emdash-plugin-github-backup](https://github.com/dennisklappe/emdash-plugin-github-backup) - Saves collection content to a GitHub repository on every edit, so you get version history in Git. *External account*
+- [emdash-render](https://github.com/awesomeem/emdash-render) - Reads content straight from D1 and renders Portable Text, for fast pages on Hono or Cloudflare Workers. *Inactive*
+- [emdash-run](https://github.com/joeblew999/emdash-run) - Runs EmDash locally for development, using `mise` and `pitchfork`.
+- [emdash-taki](https://github.com/bnomei/emdash-taki) - Speeds up page loads on Astro and Cloudflare by preloading resources.
+- [GitHub Sync (`@inari.diy/github-sync`)](https://plugins.emdashcms.com/plugins/@inari.diy/github-sync) - Two-way sync with a GitHub repository: content edits are committed as Markdown, and pushes come back into EmDash. ([Source](https://github.com/inaridiy/inaridiy.com)) *Admin install · External account*
+- [Sandboxed Plugin Example](https://github.com/azydeco/emdash-plugin-shell) - Example plugin in both native and sandboxed builds, to copy when starting a new plugin. *[Admin install](https://plugins.emdashcms.com/plugins/@azydeco.com/emdash-plugin-sandboxed-example)*
 
 ---
 
@@ -649,27 +649,27 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 *Official guides to hosting, databases, storage, and running a site in production.*
 
-- [Deploy to Cloudflare](https://docs.emdashcms.com/deployment/cloudflare/) - Official guide for deploying EmDash to Cloudflare Workers, D1 database, and R2 storage.
-- [Deploy to Node.js](https://docs.emdashcms.com/deployment/nodejs/) - Self-hosting guide for standard Linux VPS, Fly.io, Railway, and Render with SQLite or LibSQL.
-- [Database Options](https://docs.emdashcms.com/deployment/database/) - Configuration guide for Cloudflare D1, local SQLite (`better-sqlite3`), and LibSQL/Turso.
-- [Storage Options](https://docs.emdashcms.com/deployment/storage/) - Setting up Cloudflare R2 or local filesystem asset storage.
-- [Object Cache](https://docs.emdashcms.com/deployment/object-cache/) - Edge caching setup with Cloudflare KV or in-memory caches.
-- [Plugin Sandbox Configuration](https://docs.emdashcms.com/deployment/plugin-sandbox/) - Configuring Dynamic Workers and `workerd` runtime isolate sandboxing.
-- [Core Database Migrations](https://docs.emdashcms.com/deployment/core-migrations/) - Running and managing database schema updates in production.
-- [Schema Evolution](https://docs.emdashcms.com/deployment/schema-evolution/) - Best practices for evolving content schemas and seed data on deployed sites.
-- [Secrets & Key Management](https://docs.emdashcms.com/deployment/secrets/) - Managing environment variables, API tokens, and runtime secrets.
-- [Backups & Restore](https://docs.emdashcms.com/guides/backups/) - Creating snapshot backups and restoring database and media state.
-- [Site Transfer](https://docs.emdashcms.com/guides/site-transfer/) - Exporting and importing full site data across environments.
+- [Deploy to Cloudflare](https://docs.emdashcms.com/deployment/cloudflare/) - Put your site on Cloudflare Workers, with D1 for the database and R2 for files.
+- [Deploy to Node.js](https://docs.emdashcms.com/deployment/nodejs/) - Host your site on your own server, such as a Linux VPS, Fly.io, Railway, or Render, with SQLite or libSQL.
+- [Database Options](https://docs.emdashcms.com/deployment/database/) - Choose and set up the database: Cloudflare D1, SQLite, or libSQL/Turso.
+- [Storage Options](https://docs.emdashcms.com/deployment/storage/) - Choose where media files live: Cloudflare R2 or the server's disk.
+- [Object Cache](https://docs.emdashcms.com/deployment/object-cache/) - Speed up your site with a cache in Cloudflare KV or in memory.
+- [Plugin Sandbox Configuration](https://docs.emdashcms.com/deployment/plugin-sandbox/) - Set up the isolated environment that sandboxed plugins run in.
+- [Core Database Migrations](https://docs.emdashcms.com/deployment/core-migrations/) - Apply EmDash's database updates safely on a live site.
+- [Schema Evolution](https://docs.emdashcms.com/deployment/schema-evolution/) - Change your content structure and seed data on a site that's already live.
+- [Secrets & Key Management](https://docs.emdashcms.com/deployment/secrets/) - Manage environment variables, API tokens, and other secrets.
+- [Backups & Restore](https://docs.emdashcms.com/guides/backups/) - Back up your database and media, and restore them.
+- [Site Transfer](https://docs.emdashcms.com/guides/site-transfer/) - Export a whole site and import it somewhere else.
 
 ### Docker & Self-Hosting
 
 *Run EmDash in containers or on your own VPS.*
 
-- [docker-emdash (jstgnkl)](https://github.com/jstgnkl/docker-emdash) - Clean Dockerfile configuration for building self-hosted EmDash images.
-- [EmdashDeploy](https://github.com/web-casa/EmdashDeploy) - Interactive VPS deployment script featuring automated Docker setup, Caddy reverse proxy, and backup utilities. *Inactive*
-- [emdash-docker (mariandenys)](https://github.com/mariandenys/emdash-docker) - Minimal Docker Compose setup that spins up a full local EmDash blog in three commands. *Pre-1.0 · Inactive*
-- [emdash-docker (rubengmez)](https://github.com/rubengmez/emdash-docker) - Multi-architecture OCI images automatically rebuilt against upstream EmDash releases.
-- [emdash-panel](https://github.com/bitdoze/emdash-panel) - Open-source (MIT) single-VPS hosting panel for EmDash with multi-site management, HTTPS, backups, metrics, and deployments.
+- [docker-emdash (jstgnkl)](https://github.com/jstgnkl/docker-emdash) - Dockerfile for building your own EmDash image to self-host.
+- [EmdashDeploy](https://github.com/web-casa/EmdashDeploy) - Interactive script that sets up EmDash on a VPS with Docker, the Caddy web server, and backups. *Inactive*
+- [emdash-docker (mariandenys)](https://github.com/mariandenys/emdash-docker) - Docker Compose setup that starts a local EmDash blog in three commands. *Pre-1.0 · Inactive*
+- [emdash-docker (rubengmez)](https://github.com/rubengmez/emdash-docker) - Ready-made Docker images for several CPU types, rebuilt automatically for each EmDash release.
+- [emdash-panel](https://github.com/bitdoze/emdash-panel) - Hosting panel for running several EmDash sites on one VPS, with HTTPS, backups, metrics, and deployments.
 
 ---
 
@@ -681,25 +681,25 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 *Official guides for moving from WordPress.*
 
-- [EmDash for WordPress Developers](https://docs.emdashcms.com/coming-from/wordpress/) - Conceptual mapping of WordPress paradigms (post types, hooks, themes) to EmDash and Astro.
-- [Astro for WordPress Developers](https://docs.emdashcms.com/coming-from/astro-for-wp-devs/) - Primer on Astro templates, components, and zero-JS frontend architecture for PHP developers.
-- [Migrate from WordPress](https://docs.emdashcms.com/migration/from-wordpress/) - Step-by-step guide to migrating content, media, taxonomies, and users from WordPress to EmDash.
-- [Content Import](https://docs.emdashcms.com/migration/content-import/) - Technical reference on importing structured content and JSON seed files into EmDash.
-- [Porting WordPress Plugins](https://docs.emdashcms.com/migration/porting-plugins/) - Guide for translating WordPress actions, filters, and admin settings into EmDash sandboxed plugins and hooks.
-- [Porting WordPress Themes](https://docs.emdashcms.com/themes/porting-wp-themes/) - Strategies for converting PHP theme templates and block patterns into Astro components.
+- [EmDash for WordPress Developers](https://docs.emdashcms.com/coming-from/wordpress/) - How WordPress ideas such as post types, hooks, and themes map to EmDash and Astro.
+- [Astro for WordPress Developers](https://docs.emdashcms.com/coming-from/astro-for-wp-devs/) - Introduction to Astro templates and components for PHP developers.
+- [Migrate from WordPress](https://docs.emdashcms.com/migration/from-wordpress/) - Step-by-step move of content, media, taxonomies, and users from WordPress.
+- [Content Import](https://docs.emdashcms.com/migration/content-import/) - Reference for importing content and JSON seed files.
+- [Porting WordPress Plugins](https://docs.emdashcms.com/migration/porting-plugins/) - Turn WordPress plugin code (actions, filters, and settings pages) into EmDash plugins.
+- [Porting WordPress Themes](https://docs.emdashcms.com/themes/porting-wp-themes/) - Convert PHP theme templates and block patterns into Astro components.
 
 ### Migration & Import Tools
 
 *Convert and import content from WordPress, WooCommerce, Movable Type, Hatena Blog, CSV, and JSON.*
 
-- [wp-emdash](https://github.com/emdash-cms/wp-emdash) - Official companion WordPress plugin to export posts, pages, users, media, and taxonomies into EmDash seed format.
-- [`@emdash-cms/gutenberg-to-portable-text`](https://www.npmjs.com/package/@emdash-cms/gutenberg-to-portable-text) - Official AST parser converting WordPress Gutenberg blocks into Portable Text JSON. ([Source](https://github.com/emdash-cms/emdash))
-- [hatena-to-emdash](https://github.com/ochanuco/hatena-to-emdash) - CLI tool to convert Hatena Blog Movable Type exports into EmDash-ready Markdown.
-- [emdash-mt-import](https://github.com/kennyg/emdash-mt-import) - CLI importer translating standard Movable Type blog archives into EmDash seed JSON. *Inactive*
-- [`@sneaps/import-export`](https://www.npmjs.com/package/@sneaps/import-export) - Native EmDash plugin to bulk import and export collection items as CSV or JSON.
-- [Import (`@handyplugins.co/import`)](https://plugins.emdashcms.com/plugins/@handyplugins.co/import) - Sandboxed registry plugin for importing structured CSV and JSON datasets into EmDash collections. ([Source](https://github.com/HandyPlugins/emdash-import)) *Admin install*
-- [Link Find & Replace (`@agenticecom.net/link-repair-migration`)](https://plugins.emdashcms.com/plugins/@agenticecom.net/link-repair-migration) - Previews and applies old-to-new URL replacements across content entries during domain or site migrations. *Admin install*
-- [WooCommerce Migration (Moksa)](https://plugins.emdashcms.com/plugins/@moksaweb.com/moksa-woocommerce) - Migrates WooCommerce products (CSV with images), customers, coupons, and order history. *Admin install*
+- [wp-emdash](https://github.com/emdash-cms/wp-emdash) - WordPress plugin that exports posts, pages, users, media, and taxonomies in a format EmDash can import.
+- [`@emdash-cms/gutenberg-to-portable-text`](https://www.npmjs.com/package/@emdash-cms/gutenberg-to-portable-text) - Converts WordPress block editor (Gutenberg) content into EmDash's Portable Text. ([Source](https://github.com/emdash-cms/emdash))
+- [hatena-to-emdash](https://github.com/ochanuco/hatena-to-emdash) - Converts Hatena Blog exports into Markdown ready for EmDash.
+- [emdash-mt-import](https://github.com/kennyg/emdash-mt-import) - Imports Movable Type blog archives into EmDash. *Inactive*
+- [`@sneaps/import-export`](https://www.npmjs.com/package/@sneaps/import-export) - Bulk import and export of collection items as CSV or JSON.
+- [Import (`@handyplugins.co/import`)](https://plugins.emdashcms.com/plugins/@handyplugins.co/import) - Imports CSV and JSON data into your collections. ([Source](https://github.com/HandyPlugins/emdash-import)) *Admin install*
+- [Link Find & Replace (`@agenticecom.net/link-repair-migration`)](https://plugins.emdashcms.com/plugins/@agenticecom.net/link-repair-migration) - Finds old URLs in your content and replaces them with new ones, with a preview first. Useful after moving to a new domain. *Admin install*
+- [WooCommerce Migration (Moksa)](https://plugins.emdashcms.com/plugins/@moksaweb.com/moksa-woocommerce) - Moves WooCommerce products (with images), customers, coupons, and order history to EmDash. *Admin install*
 
 ---
 
