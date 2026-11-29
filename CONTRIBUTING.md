@@ -18,7 +18,7 @@ Stars, age, a license, and public source code are not required. EmDash is young,
 
 A few more rules:
 
-- **Plugins on the registry.** The [plugin registry](https://plugins.emdashcms.com/) already lists every published plugin, so this list doesn't try to repeat it. When you add a registry plugin, say in your pull request what it does that the plugins already listed don't.
+- **Plugins on the registry.** The [plugin registry](https://plugins.emdashcms.com/) already lists every published plugin, so this list doesn't repeat it. A registry plugin is added when it links a public source repository and has shipped at least one update (two or more releases). A plugin that does something no listed entry does can be added after its first release; say what it adds in your pull request. Each plugin section links to a registry search for everything else, and the monthly health check lists registry plugins that newly meet this rule.
 - **Articles and videos** should be substantive and focused on EmDash. For news events, we keep the official post and a few distinct takes.
 - **Sites in What People Build** should be live, visibly built with EmDash, and have real content rather than a demo.
 - **Your own project** is welcome. Just say so in your pull request.

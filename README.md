@@ -232,22 +232,23 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [`emdash-cms/blob-proxy`](https://github.com/emdash-cms/blob-proxy) - AT Protocol image and media blob proxy built on Cloudflare Workers Cache.
 - [`@emdash-cms/plugin-ai-moderation`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/ai-moderation) - Automated content and comment moderation powered by Cloudflare Workers AI (Llama Guard).
 - [`@emdash-cms/plugin-ai-search`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/ai-search) - First-party Cloudflare AI Search plugin shipped with EmDash 1.4. ([Docs](https://docs.emdashcms.com/plugins/ai-search/))
-- [`@emdash-cms/plugin-atproto`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/atproto) - Syndication and federation to the AT Protocol network and standard.site.
-- [`@emdash-cms/plugin-audit-log`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/audit-log) - Audit trail tracking all editorial and administrative changes across the CMS.
+- [`@emdash-cms/plugin-atproto`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/atproto) - Syndication and federation to the AT Protocol network and standard.site. *[Admin install](https://plugins.emdashcms.com/plugins/@plugins.emdashcms.com/atproto)*
+- [`@emdash-cms/plugin-audit-log`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/audit-log) - Audit trail tracking all editorial and administrative changes across the CMS. *[Admin install](https://plugins.emdashcms.com/plugins/@plugins.emdashcms.com/audit-log)*
 - [`@emdash-cms/plugin-color`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/color) - Color picker field widget for visual design controls in the admin.
 - [`@emdash-cms/plugin-embeds`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/embeds) - Rich oEmbed embed blocks (YouTube, Vimeo, Bluesky, X/Twitter, Mastodon, Spotify).
 - [`@emdash-cms/plugin-field-kit`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/field-kit) - Composable field widgets for JSON attributes (dynamic lists, key-value maps, object forms, tag pickers).
 - [`@emdash-cms/plugin-forms`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/forms) - Form builder with customizable fields, spam protection, entry storage, and webhook alerts.
 - [`@emdash-cms/plugin-troubleshooting`](https://github.com/emdash-cms/plugin-troubleshooting) - Diagnostics and runtime troubleshooting tool for inspecting object caching, KV keys, and runtime state.
-- [`@emdash-cms/plugin-webhook-notifier`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/webhook-notifier) - Dispatches HTTP webhooks to external services whenever content is created, updated, or published.
+- [`@emdash-cms/plugin-webhook-notifier`](https://github.com/emdash-cms/emdash/tree/main/packages/plugins/webhook-notifier) - Dispatches HTTP webhooks to external services whenever content is created, updated, or published. *[Admin install](https://plugins.emdashcms.com/plugins/@plugins.emdashcms.com/webhook-notifier)*
 
 ### SEO & Discovery
 
-*Help search engines and AI assistants find, understand, and rank your site.*
+*Help search engines and AI assistants find, understand, and rank your site. More on the registry: [SEO](https://plugins.emdashcms.com/search?q=seo) plugins.*
 
 - [aeo-ultimate-emdash](https://github.com/tampawebtech/aeo-ultimate-emdash) - Answer Engine Optimization (AEO) and semantic knowledge graph for AI search agents.
 - [Agent Ready (WorkPods)](https://plugins.emdashcms.com/plugins/@workpods.ai/agent-ready) - Flags what search engines, AI answers, and agents trip on in content. ([Source](https://github.com/workpodsagents/emdash-agent-ready)) *Admin install*
 - [AI Visibility Checker](https://github.com/meelis545/qqq-emdash-ai-visibility) - Checks whether ChatGPT, Gemini, Claude, and Perplexity crawlers can read the site.
+- [Aranx](https://github.com/aranx-ai/emdash-plugin) - Saves each SEO blog article written by Aranx as an EmDash post with its image and categories, and publishes it on request. *[Admin install](https://plugins.emdashcms.com/plugins/@aranx.com/aranx) · External account*
 - [Crosslink (`@meekmedia.bsky.social/crosslink`)](https://plugins.emdashcms.com/plugins/@meekmedia.bsky.social/crosslink) - Real-time internal link suggestions while writing, orphan page reports, and a related-posts JSON route. *Admin install*
 - [emdash-human-sitemap](https://github.com/masonjames/emdash-human-sitemap) - Visual, accessible sitemap block and Astro component for human visitors. *Inactive*
 - [emdash-plugin-indexnow](https://github.com/jesseagleboy/emdash-plugin-indexnow) - Automatically pings IndexNow-participating search engines whenever EmDash pages or events are published or unpublished. ([npm](https://www.npmjs.com/package/emdash-plugin-indexnow))
@@ -265,6 +266,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [plugin-ai-discovery](https://github.com/awesomeem/plugin-ai-discovery) - Generates machine-readable `llms.txt`, agent manifests, and semantic discovery links. *Pre-1.0 · Inactive*
 - [Publish Check](https://github.com/smrht/emdash-plugins/tree/main/packages/publish-check) - Pre-publish checks for titles, descriptions, headings, alt text, links, and HTML. *[Admin install](https://plugins.emdashcms.com/plugins/@emdashplugins.bsky.social/publish-check)*
 - [QuixSEO](https://github.com/emquix-com/QuixSEO) - MIT SEO toolkit with editorial guidance, structured data, and reviewed sitemaps. *[Admin install](https://plugins.emdashcms.com/plugins/@emquix.com/quixseo)*
+- [SEOdash](https://github.com/stevenorechow/seodash) - Titles, social cards, structured data, content analysis, a site audit, instant indexing, and publishing rules, built on EmDash's SEO fields. *[Admin install](https://plugins.emdashcms.com/plugins/@stevenorechow.me/seodash)*
 - [seo-guard (`@eclipsedigi.bsky.social/seo-guard`)](https://plugins.emdashcms.com/plugins/@eclipsedigi.bsky.social/seo-guard) - Pre-publish guardrail that blocks publishing posts failing basic SEO checks (title/description length, featured image, slug). ([GitHub](https://github.com/Eclipse-Digital-Inc/emdash-plugins)) *Admin install*
 - [SEO & Schema Markup (`@moorage.dev/seo`)](https://github.com/moorage-dev/moorage) - Yoast-style SEO plugin with JSON-LD structured data, Google SERP preview, SEO checks, `noindex` controls, and WordPress redirect imports. *[Admin install](https://plugins.emdashcms.com/plugins/@moorage.dev/seo)*
 - [SEO Suite (`@nookeshk.bsky.social/seo-suite`)](https://plugins.emdashcms.com/plugins/@nookeshk.bsky.social/seo-suite) - Focus-keyphrase analysis, readability scoring, JSON-LD schema, redirect management, and SEO health checks. ([Source](https://github.com/nookeshkarri7/emdash-seo-suite-plugin)) *Admin install*
@@ -273,9 +275,10 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Analytics
 
-*See who visits your site and what they read.*
+*See who visits your site and what they read. More on the registry: [analytics](https://plugins.emdashcms.com/search?q=analytics) plugins.*
 
 - [Analytics & Cookies (`@moorage/plugin-analytics`)](https://github.com/moorage-dev/moorage/tree/main/packages/plugin-analytics) - GA4, GTM, Meta Pixel, Clarity, LinkedIn, TikTok, Plausible and Umami by ID, held back by a cookie banner (seven languages, Consent Mode v2) until the visitor agrees. ([npm](https://www.npmjs.com/package/@moorage/plugin-analytics))
+- [Cloudflare Web Analytics (chiji.tech)](https://github.com/Chiji1108/emdash-plugin-cloudflare-analytics) - Shows Cloudflare Web Analytics visits, top pages, page list, and insights in the admin. No cron or sync; runs on Workers Free. *[Admin install](https://plugins.emdashcms.com/plugins/@chiji.tech/cloudflare-analytics)*
 - [Dynamic QR (`@nookeshk.bsky.social/dynamic-qr`)](https://plugins.emdashcms.com/plugins/@nookeshk.bsky.social/dynamic-qr) - Generates customizable dynamic QR codes with scan analytics in EmDash. ([Source](https://github.com/nookeshkarri7/emdash-dynamic-qr)) *Admin install*
 - [em-analytics-hub](https://github.com/facuzarate04/em-analytics-hub) - Privacy-first analytics suite with custom conversion funnels, goals, and campaign attribution. *Pre-1.0 · Inactive*
 - [em-content-insights](https://github.com/facuzarate04/em-content-insights) - Privacy-respecting post analytics (read depth, read rate, average time on page, referrers). *Pre-1.0 · Inactive*
@@ -290,10 +293,11 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Email & Newsletters
 
-*Send email from your site (sign-in links, form notifications, invites) and run a newsletter.*
+*Send email from your site (sign-in links, form notifications, invites) and run a newsletter. More on the registry: [email](https://plugins.emdashcms.com/search?q=email) plugins.*
 
 - [Bulletin (`@meekmedia.bsky.social/bulletin`)](https://plugins.emdashcms.com/plugins/@meekmedia.bsky.social/bulletin) - Privacy-first newsletter subscriber manager with double opt-in and one-click post-to-email broadcasts. *Admin install*
 - [Cloudflare Email Sending (cfreear)](https://plugins.emdashcms.com/plugins/@cfreear.bsky.social/emdash-cf-email-sending) - Alternative Cloudflare Email Sending provider. *Admin install*
+- [Countdown GIF & Evergreen Timer](https://github.com/isupermantw/fastblog-plugins) - Animated GIF89a countdown timers for emails, evergreen deadline 302 redirects, a Block Kit dashboard, and MCP tools. Needs no permissions. *[Admin install](https://plugins.emdashcms.com/plugins/@plugins.fastblog.cc/countdown-gif)*
 - [Emails (alpineux)](https://plugins.emdashcms.com/plugins/@alpineux.bsky.social/emails) - Sends sign-in links, invites, and messages through Cloudflare Email Sending from the site's own domain. *Admin install*
 - [emdash-aws-ses](https://github.com/AB6162/emdash-aws-ses) - Amazon Simple Email Service (SES) SMTP transport. *External account*
 - [emdash-light-smtp](https://github.com/apsulis/emdash-light-smtp) - Hardened SMTP provider for self-hosted Node.js EmDash with mandatory TLS. ([npm](https://www.npmjs.com/package/@apsulis/emdash-light-smtp))
@@ -313,11 +317,12 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-smtp](https://github.com/masonjames/emdash-smtp) - Full-parity SMTP and transactional email plugin with sender settings, fallback delivery, and private delivery logs. ([npm](https://www.npmjs.com/package/emdash-smtp)) *[Admin install](https://plugins.emdashcms.com/plugins/@masonjames.com/emdash-smtp)*
 - [Fastmail](https://github.com/govi218/emdash-plugin-fastmail) - Sends EmDash email through Fastmail's JMAP API. Works on Workers. *[Admin install](https://plugins.emdashcms.com/plugins/@gov.glados.computer/fastmail) · External account*
 - [Forward Email (`@numoteq.com/forward-email`)](https://github.com/numoteq/js-packages) - Transactional email delivery for EmDash via the Forward Email HTTP API. *[Admin install](https://plugins.emdashcms.com/plugins/@numoteq.com/forward-email) · External account*
+- [Resend Broadcasts](https://github.com/tjsheppard/resend-broadcasts) - Sends an approved email to a Resend segment when an entry is published. Unofficial; not affiliated with Resend. *[Admin install](https://plugins.emdashcms.com/plugins/@shepp.dev/resend-broadcasts) · External account*
 - [Resend (msale)](https://plugins.emdashcms.com/plugins/@msale.com/resend) - Delivers magic links, invites, and recovery mail through the Resend API. *Admin install · External account*
 
 ### Notifications & Chat
 
-*Get alerts in Slack, Discord, or by text message, and let visitors message you.*
+*Get alerts in Slack, Discord, or by text message, and let visitors message you. More on the registry: [notification](https://plugins.emdashcms.com/search?q=notifications) plugins.*
 
 - [emdash-discord-notifier](https://github.com/raghuchinnannan/emdash-discord-notifier) - Sends Discord webhook notifications and digests for published posts, comments, media uploads, and form submissions. *[Admin install](https://plugins.emdashcms.com/plugins/@raghuchinnannan.bsky.social/discord-notifier) · External account*
 - [emdash-plugin-comment-notify](https://github.com/DavidPivert/emdash-plugin-comment-notify) - Emails site administrators when new comments are posted or held for moderation. *[Admin install](https://plugins.emdashcms.com/plugins/@lasymphonieagency.com/comment-notify)*
@@ -328,7 +333,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Forms, Surveys & CRM
 
-*Contact forms, surveys, polls, and tools for following up on leads.*
+*Contact forms, surveys, polls, and tools for following up on leads. More on the registry: [forms](https://plugins.emdashcms.com/search?q=forms) plugins.*
 
 - [action-pages](https://github.com/adpena/action-pages) - Composable campaign action pages (petitions, fundraising, signups, CRM) running edge-native on Cloudflare Workers. ([npm](https://www.npmjs.com/package/@adpena/action-pages)) *Inactive*
 - [Contact Forms (`@bitdoze.com/emdashhq-contact-forms`)](https://plugins.emdashcms.com/plugins/@bitdoze.com/emdashhq-contact-forms) - Embeddable contact form builder with submission storage and site email provider delivery. ([Source](https://github.com/bitdoze/emdashhq.com)) *Admin install*
@@ -345,13 +350,15 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [Lead Follow-Up Desk (`@agenticecom.net/lead-desk`)](https://plugins.emdashcms.com/plugins/@agenticecom.net/lead-desk) - Sales CRM inside EmDash for tracking lead ownership, pipeline stages, follow-up dates, and private notes. *Admin install*
 - [Product Roadmap (`@vapvarun.bsky.social/roadmap`)](https://plugins.emdashcms.com/plugins/@vapvarun.bsky.social/roadmap) - Public product roadmap and feature voting board with a shipped changelog. ([Source](https://github.com/wbcomdesigns/emdash-roadmap)) *Admin install*
 - [`@quickprice/emdash-leads`](https://www.npmjs.com/package/@quickprice/emdash-leads) - Interactive QuickPrice lead capture form block for EmDash sites. *External account*
+- [QuixForms](https://github.com/emquix-com/QuixForms) - Form builder with conditional logic and notifications: a sandboxed backend with a Block Kit editor, an optional Advanced React editor, and an Astro renderer. *[Admin install](https://plugins.emdashcms.com/plugins/@emquix.com/quixforms)*
 - [semics E-sign](https://github.com/semics-uk/emdash-plugins/tree/main/packages/esign) - Simple electronic signatures with Markdown templates, a typed or drawn signature, an audit trail, a signed PDF, and a public verification page. *[Admin install](https://plugins.emdashcms.com/plugins/@semics.co.uk/semics-esign)*
 - [WB Polls (`@vapvarun.bsky.social/polls`)](https://plugins.emdashcms.com/plugins/@vapvarun.bsky.social/polls) - Interactive polls and voting blocks with single-vote enforcement and live result displays. ([Source](https://github.com/wbcomdesigns/emdash-polls)) *Admin install*
 
 ### Commerce & Payments
 
-*Sell products, take payments, and handle orders and shipping.*
+*Sell products, take payments, and handle orders and shipping. More on the registry: [ecommerce](https://plugins.emdashcms.com/search?q=ecommerce) and [payment](https://plugins.emdashcms.com/search?q=payments) plugins.*
 
+- [Account Wallet](https://github.com/alexasomba/emdash-plugin-wallet) - Customer account balances, rewards, and wallet payments. *[Admin install](https://plugins.emdashcms.com/plugins/@alexasomba.bsky.social/wallet-payments)*
 - [Carte](https://github.com/foreztgump/carte) - Restaurant commerce plugin family for EmDash featuring digital menus, table reservations, and Stripe online ordering. *Pre-1.0*
 - [Coffer (formerly EmDash-MoneroPay)](https://github.com/dwightsabeast/coffer) - Privacy-focused cryptocurrency payment plugin accepting Monero. Work in progress — not yet ready to take real payments. *[Admin install](https://plugins.emdashcms.com/plugins/@dwightsabeast.tngl.sh/coffer)*
 - [Coldtill Crypto Payments](https://github.com/Coldtill/emdash-crypto-payment-gateway) - Accepts USDT, USDC, BTC, ETH, SOL and 200+ coins directly to the merchant's own wallets. ([DashCommerce gateway](https://github.com/Coldtill/dashcommerce-crypto-payment-gateway)) *[Admin install](https://plugins.emdashcms.com/plugins/@coldtill.com/coldtill) · External account*
@@ -367,6 +374,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-plugin-medusa](https://github.com/BlackSwampAI/emdash-plugin-medusa) - Native EmDash CMS plugin for live Medusa v2 commerce product references.
 - [emdash-plugin-paystack](https://github.com/alexasomba/emdash-plugin-paystack) - Paystack payment plugin for African markets. *[Admin install](https://plugins.emdashcms.com/plugins/@alexasomba.bsky.social/paystack-payments) · External account*
 - [emdash-plugin-zarinpal](https://github.com/taleghanidev/emdash-plugin-zarinpal) - Zarinpal (Iran) payment gateway with payment links, server checkout, and verified callbacks on Workers and Node.js. *External account*
+- [emdash-stripe](https://github.com/welbinator/emdash-stripe) - Stripe-powered ecommerce for EmDash: checkout sessions, order tracking, and email receipts. *[Admin install](https://plugins.emdashcms.com/plugins/@jameswelbes.bsky.social/emdash-stripe) · External account*
 - [emdash-stripe-checkout](https://github.com/ecommerceave/emdash-stripe-checkout) - Stripe Checkout payment integration for EmDash stores. *[Admin install](https://plugins.emdashcms.com/plugins/@ecommerceave.com/emdash-stripe-checkout) · External account*
 - [Moksa Commerce Core](https://plugins.emdashcms.com/plugins/@moksaweb.com/moksa-commerce-core) - Base of the Moksa suite: products, cart, checkout, orders, and stock holds. The wider suite adds ECPay, NewebPay, PAYUNi, SmilePay, PayNow, PChomePay, SHOPLINE, Amego e-invoices, LINE login and messaging, loyalty, affiliates, bookings and group buys, and Meta/GA4 feeds. ([Self-hosted packs on npm](https://www.npmjs.com/package/@moksa/commerce-pack-all), [`npm create @moksa/shop`](https://www.npmjs.com/package/@moksa/create-shop)) *Admin install*
 - [Moksa Order Emails](https://plugins.emdashcms.com/plugins/@moksaweb.com/moksa-commerce-notify) - Order lifecycle emails (confirmation, paid, shipped, pickup-ready, refunds, invoices) with a send log and resend. *Admin install*
@@ -379,17 +387,18 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Memberships & Courses
 
-*Sell access to content, run memberships, and teach online courses.*
+*Sell access to content, run memberships, and teach online courses. More on the registry: [membership](https://plugins.emdashcms.com/search?q=membership) plugins.*
 
 - [emdashlearn](https://github.com/emdash-learn/emdashlearn) - Open-source LMS plugin providing courses, lessons, and student progress tracking on the edge.
 - [emdash-lms](https://github.com/tohaitrieu/emdash-lms) - Learning management system plugin supporting courses, memberships, quizzes, and digital certificates. ([npm](https://www.npmjs.com/package/emdash-lms)) *Inactive*
 - [emdash-paid-access](https://github.com/masonjames/emdash-paid-access) - Stripe memberships and HTTP `x402` pay-per-read content paywall plugin for EmDash with an Astro companion component. *External account*
 - [emdash-restrict-with-stripe](https://github.com/masonjames/emdash-restrict-with-stripe) - Restricts content and sells access with Stripe. *External account*
+- [Learnomy](https://github.com/wbcomdesigns/emdash-learnomy) - Free courses with lessons in the editor, free enrollment, progress tracking, and a quiz per lesson. No payments. *[Admin install](https://plugins.emdashcms.com/plugins/@vapvarun.bsky.social/learnomy)*
 - [milo-emdash](https://www.npmjs.com/package/milo-emdash) - Sell subscriptions, memberships, one-off digital products, and protected downloads on EmDash with Stripe, coupons, taxes, and a member portal. *External account*
 
 ### Authentication & Access Control
 
-*Change how people sign in to your site and its admin panel.*
+*Change how people sign in to your site and its admin panel. More on the registry: [authentication](https://plugins.emdashcms.com/search?q=authentication) plugins.*
 
 - [emdash-admin-login-classic](https://github.com/marks-zyz/emdash-admin-login-classic) - Classic WordPress-style email and password sign-in for the EmDash admin alongside passkeys and magic links. ([npm](https://www.npmjs.com/package/emdash-admin-login-classic))
 - [emdash-auth-discord](https://github.com/leCielEtoile/emdash-auth-discord) - Discord OAuth login provider for EmDash with Discord server (guild) membership gating and role mapping. *External account*
@@ -399,7 +408,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Security & Site Protection
 
-*Block spam, bots, and attacks, or lock the site while you work on it.*
+*Block spam, bots, and attacks, or lock the site while you work on it. More on the registry: [security](https://plugins.emdashcms.com/search?q=security) and [spam](https://plugins.emdashcms.com/search?q=spam) plugins.*
 
 - [Comment Spam Protection (Peachfin)](https://plugins.emdashcms.com/plugins/@peachfinthemes.com/comment-spam-protection) - Local comment spam rules: blocked words, links, language, duplicates, and rate limits. *Admin install*
 - [CrowdSec (`@shane.bsky.shas.am/emdash-crowdsec`)](https://plugins.emdashcms.com/plugins/@shane.bsky.shas.am/emdash-crowdsec) - Displays CrowdSec alerts, active bans, and top security threats from your Local API inside the EmDash admin. ([Source](https://github.com/shanelord01/emdash-crowdsec)) *Admin install*
@@ -411,7 +420,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Accessibility & Privacy
 
-*Check your site for accessibility problems and handle cookie consent.*
+*Check your site for accessibility problems and handle cookie consent. More on the registry: [accessibility](https://plugins.emdashcms.com/search?q=accessibility) and [cookie](https://plugins.emdashcms.com/search?q=cookie) plugins.*
 
 - [accessibility-toolkit](https://github.com/susheel250/accessibility-toolkit) - WCAG 2.2 AA and Section 508 accessibility widget for EmDash.
 - [Cookie Consent (`@desidashlab.bsky.social/cookie-consent`)](https://plugins.emdashcms.com/plugins/@desidashlab.bsky.social/cookie-consent) - GDPR cookie consent banner with category-level blocking, Google Consent Mode support, and consent audit logging. ([Source](https://github.com/desidashlab/emdash-cookie-consent)) *Admin install*
@@ -424,7 +433,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Translation & Languages
 
-*Run your site in more than one language.*
+*Run your site in more than one language. More on the registry: [translation](https://plugins.emdashcms.com/search?q=translation) plugins.*
 
 - [emdash-i18n](https://github.com/alfgago/emdash-i18n) - Multi-locale translation manager with REST API, automatic caching, and translation coverage tracking. ([npm](https://www.npmjs.com/package/emdash-i18n-translations)) *Pre-1.0 · Inactive*
 - [emdash-plugin-linguadash](https://github.com/swissky/emdash-plugin-linguadash) - Content localization and translation plugin supporting DeepL, Google Translate, and OpenAI models. ([npm](https://www.npmjs.com/package/emdash-plugin-linguadash)) *[Admin install](https://plugins.emdashcms.com/plugins/@swiss.ky/linguadash) · External account*
@@ -432,9 +441,11 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Media & Images
 
-*Optimize, generate, describe, and organize images and other media.*
+*Optimize, generate, describe, and organize images and other media. More on the registry: [image](https://plugins.emdashcms.com/search?q=images) plugins.*
 
+- [Auto Thumbnail Design](https://github.com/RieTamura/Auto-Thumbnail) - Thumbnail design for posts without an image. Needs the Obsidian plugin Post To EmDash, which draws the title and date on it. *[Admin install](https://plugins.emdashcms.com/plugins/@rietamura.com/auto-thumbnail)*
 - [emdash-media-editor](https://github.com/joyce5438/emdash-media-editor) - Edits image alt text and captions.
+- [EmDash Picture](https://github.com/NodeArt/emdash-plugin-picture) - Responsive `<picture>` image catalog, AVIF/PNG variant resolver, and Astro/Svelte components. *[Admin install](https://plugins.emdashcms.com/plugins/@nodeart.io/emdash-picture)*
 - [emdash-plugin-ai-alt-text](https://github.com/DavidPivert/emdash-plugin-ai-alt-text) - Generates localized image alt text with Claude directly from the EmDash media library. *[Admin install](https://plugins.emdashcms.com/plugins/@lasymphonieagency.com/ai-alt-text) · External account*
 - [emdash-plugin-bulk-upload](https://github.com/afonsojramos/emdash-plugin-bulk-upload) - Drag-and-drop bulk upload admin page that automatically creates draft entries for every uploaded media file.
 - [emdash-plugin-modern-images](https://github.com/adrianoamalfi/emdash-plugin-modern-images) - Converts uploaded media to modern WebP/AVIF formats with responsive srcset delivery, disk caching, and LCP preload support. *Pre-1.0 · Inactive*
@@ -449,7 +460,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Editor & Content Blocks
 
-*New blocks and fields for richer content: callouts, code, math, tables, author boxes, and more.*
+*New blocks and fields for richer content: callouts, code, math, tables, author boxes, and more. More on the registry: [block](https://plugins.emdashcms.com/search?q=blocks) plugins.*
 
 - [bible-emdash-plugin](https://github.com/midvash/bible-emdash-plugin) - Auto-links scripture references (English, Portuguese, Spanish) with hover tooltips via the Midvash API. *[Admin install](https://plugins.emdashcms.com/plugins/@midvash.com/bible-by-midvash)*
 - [Content Widgets (`@bitdoze.com/emdashhq-widgets`)](https://plugins.emdashcms.com/plugins/@bitdoze.com/emdashhq-widgets) - Portable Text article widgets including notices, accordions, tabs, steps, product boxes, embeds, cards, quotes, and TOC. ([Source](https://github.com/bitdoze/emdashhq.com)) *Admin install*
@@ -477,8 +488,9 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Site Features
 
-*Add a whole feature to your site: events, a directory, reviews, bookings, a knowledge base, or AI search.*
+*Add a whole feature to your site: events, a directory, reviews, bookings, a knowledge base, or AI search. More on the registry: [events](https://plugins.emdashcms.com/search?q=events) plugins.*
 
+- [API Indonesia: Holidays & Prayer Times](https://github.com/khmuhtadin/emdash-plugin-api-indonesia) - Indonesian public holidays, cuti bersama (collective leave days), and daily prayer times on the dashboard and site, from API Indonesia. *[Admin install](https://plugins.emdashcms.com/plugins/@apiindonesia.id/api-indonesia) · External account*
 - [emdash-ai-search](https://github.com/theweekendprojects/emdash-ai-search) - Semantic vector search and AI chat bar powered by Cloudflare AI Search and Workers AI.
 - [emdash-document-revisions](https://github.com/benbalter/emdash-document-revisions) - Port of WP Document Revisions by Ben Balter providing versioned document management stored privately in Cloudflare R2 and served via permission-checked permalinks.
 - [emdash-injectai](https://github.com/muzammildafedar/emdash-injectai) - Adds Retrieval-Augmented Generation (RAG) chatbot support across uploaded files and collections. *External account*
@@ -487,13 +499,15 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [Eventual RSVP Core](https://github.com/Vermeulen-Solutions/eventual-rsvp-core) - Multilingual events with rich text descriptions, recurrence rules, saved venues, and iCalendar feeds. *[Admin install](https://plugins.emdashcms.com/plugins/@vermeulen.solutions/eventual)*
 - [KnowX Knowledge Base (`@vapvarun.bsky.social/knowx`)](https://plugins.emdashcms.com/plugins/@vapvarun.bsky.social/knowx) - Searchable knowledge base and help center plugin with categories, article feedback ratings, and reader search analytics. ([Source](https://github.com/wbcomdesigns/emdash-knowx)) *Admin install*
 - [Listora (`emdash-listora`)](https://github.com/wbcomdesigns/emdash-listora) - Moderated local business directory plugin with map integration, 10 listing types, member submissions, reviews, and listing claims. *[Admin install](https://plugins.emdashcms.com/plugins/@vapvarun.bsky.social/listora)*
+- [Randomizer](https://github.com/alexlmiller/emdash-randomizer) - Sends visitors to a random published entry, optionally limited to a category, tag, or byline. *[Admin install](https://plugins.emdashcms.com/plugins/@alexmiller.net/randomizer)*
+- [Restaurant Opening & Closing Checklists](https://github.com/TenorOps/emdash-shift-checklists) - Create checklists for restaurant shifts, record completed tasks, and review past shifts. *[Admin install](https://plugins.emdashcms.com/plugins/@tenorops.com/restaurant-shift-checklists)*
 - [semics Events](https://github.com/semics-uk/emdash-plugins/tree/main/packages/events) - Event bookings and ticketing: ticket types, capacity, a booking page, confirmation emails, calendar files, a waitlist, and recurring events. *[Admin install](https://plugins.emdashcms.com/plugins/@semics.co.uk/semics-events)*
 - [`@sneaps/booking-embed`](https://www.npmjs.com/package/@sneaps/booking-embed) - Cal.com and Calendly booking widgets (floating button, element trigger, and inline calendar block) for EmDash sites. *External account*
 - [WB Reviews (`@vapvarun.bsky.social/reviews`)](https://plugins.emdashcms.com/plugins/@vapvarun.bsky.social/reviews) - Star ratings and moderated user reviews for EmDash articles and pages. ([Source](https://github.com/wbcomdesigns/emdash-reviews)) *Admin install*
 
 ### Page Builders & Layout
 
-*Design pages visually by dragging and arranging blocks.*
+*Design pages visually by dragging and arranging blocks. More on the registry: [page builder](https://plugins.emdashcms.com/search?q=page+builder) plugins.*
 
 - [builderdash](https://github.com/lickybuay/builderdash) - Elementor-inspired native visual page builder plugin for EmDash with live preview, drag-and-drop blocks, and an inspector panel.
 - [emcanvas](https://github.com/emcanvas/emcanvas) - Visual canvas drag-and-drop page builder for EmDash entries and landing pages. *Inactive*
@@ -506,7 +520,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Banners, Popups & Custom Code
 
-*Add announcement bars and popups, or put custom code on every page.*
+*Add announcement bars and popups, or put custom code on every page. More on the registry: [banner](https://plugins.emdashcms.com/search?q=banner) plugins.*
 
 - [Announcement Bar (DesiDashLab)](https://github.com/desidashlab/emdash-announcement-bar) - Shows a bar at the top or bottom of every page with a message and a link, with start and end dates and a close button. *[Admin install](https://plugins.emdashcms.com/plugins/@desidashlab.bsky.social/announcement-bar)*
 - [emdash-header-footer-code](https://github.com/jithinsk/emdash-header-footer-code) - Injects analytics snippets, verification meta tags, chat widgets, and custom CSS/JS into the `<head>` or `<body>` without editing theme files.
@@ -519,7 +533,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Social & Sharing
 
-*Share posts to social networks automatically, and let visitors share, comment, and react.*
+*Share posts to social networks automatically, and let visitors share, comment, and react. More on the registry: [social](https://plugins.emdashcms.com/search?q=social) plugins.*
 
 - [BulkPublish](https://github.com/azeemkafridi/emdash-bulkpublish) - Auto-shares posts to Instagram, Facebook, X, LinkedIn, Threads, and Bluesky on publish. *[Admin install](https://plugins.emdashcms.com/plugins/@bulkpublish-plugin.bsky.social/bulkpublish) · External account*
 - [emdash-plugin-social-comments](https://github.com/siygle/emdash-plugin-social-comments) - Bluesky-powered federated comment threads for EmDash posts. *External account*
@@ -528,15 +542,19 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-to-buffer-plugin](https://github.com/devjusty/emdash-to-buffer-plugin) - Queues newly published posts to Buffer social channels. *[Admin install](https://plugins.emdashcms.com/plugins/@justy.dev/emdash-to-buffer) · External account*
 - [EmDash to Buffer Plus](https://plugins.emdashcms.com/plugins/@shane.bsky.shas.am/emdash-to-buffer-plus) - Shares new entries to Buffer with formatting fitted to each network, plus delivery tracking and reports. ([Source](https://github.com/shanelord01/emdash-to-buffer-plus)) *Admin install · External account*
 - [Emoji Reactions](https://github.com/toya-mimura/emdash-plugin-emoji-reactions) - Lets visitors react to posts with emoji. *[Admin install](https://plugins.emdashcms.com/plugins/@toya-mimura.bsky.social/reactions)*
+- [MyOG.social images](https://github.com/MyOG-social/emdash-plugin-myog) - Generates og:image social cards for published pages without their own image, through the paid MyOG.social service. Needs a MyOG plan or trial and a registered hostname. *[Admin install](https://plugins.emdashcms.com/plugins/@myog.social/myog) · External account*
+- [Revid](https://github.com/revid-ai/emdash-plugin-revid) - Turns each post into a short video with voice, captions, and music, and gives the site's AI agent Revid tools. *[Admin install](https://plugins.emdashcms.com/plugins/@tmaker.io/revid) · External account*
 - [Share Buttons (DesiDashLab)](https://github.com/desidashlab/emdash-share-buttons) - Adds share buttons for X, Facebook, LinkedIn, WhatsApp, Bluesky, Telegram, and more to every post, plus copy link and the phone's share sheet. *[Admin install](https://plugins.emdashcms.com/plugins/@desidashlab.bsky.social/share-buttons)*
 
 ### Import, Export & Sync
 
-*Bring content in from Notion, Obsidian, RSS feeds, Bluesky, and files, or send it out as exports and feeds.*
+*Bring content in from Notion, Obsidian, RSS feeds, Bluesky, and files, or send it out as exports and feeds. More on the registry: [import](https://plugins.emdashcms.com/search?q=import) plugins.*
 
 - [Bluesky To EmDash](https://github.com/RieTamura/Bluesky-To-EmDash) - Syncs the site owner's Bluesky posts into an EmDash collection. *[Admin install](https://plugins.emdashcms.com/plugins/@rietamura.com/bluesky-feed) · External account*
+- [Brix Signage](https://github.com/BenLoveitt/brix-signage) - Shows your latest posts on TV screens with Brix digital signage; screens update when you publish. *[Admin install](https://plugins.emdashcms.com/plugins/@brixsignage.com/brix-signage) · External account*
 - [emdash-notion](https://github.com/kjfsm/emdash-notion) - Webhook synchronization of Notion pages and databases into EmDash collections as Portable Text. ([npm](https://www.npmjs.com/package/@emdash-notion/sync)) *External account*
 - [emdash-rss-aggregator](https://github.com/EngDawood/emdash-rss-aggregator) - RSS/Atom feed importer and aggregator that ingests external feeds as regular EmDash content entries.
+- [Notion To EmDash](https://github.com/RieTamura/Notion-To-EmDash) - Posts pages from a Notion database to your EmDash site. *[Admin install](https://plugins.emdashcms.com/plugins/@rietamura.com/notion-to-emdash) · External account*
 - [obsidian-pensieve-publisher](https://github.com/deathemperor/obsidian-pensieve-publisher) - Publish notes and articles directly from Obsidian to your EmDash CMS. *Inactive*
 - [Pinnacle Export & Feeds](https://plugins.emdashcms.com/plugins/@pinnacleplugins.com/pinnacle-export-feeds) - Exports collections as CSV or JSON, and serves Google Merchant, RSS, Atom, and JSON feeds from your site. *Admin install*
 - [Pinnacle Feed Import](https://plugins.emdashcms.com/plugins/@pinnacleplugins.com/pinnacle-feed-import) - Imports CSV, JSON, and XML feeds into any collection, by hand or on a schedule, with field mapping and a run log. *Admin install*
@@ -546,7 +564,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 ### Editorial Workflow & Maintenance
 
-*Approvals, schedules, checklists, and tools that keep content and links healthy.*
+*Approvals, schedules, checklists, and tools that keep content and links healthy. More on the registry: [editorial](https://plugins.emdashcms.com/search?q=editorial) plugins.*
 
 - [Automations (HandyPlugins)](https://github.com/HandyPlugins/emdash-automations) - Trigger and action automations. *[Admin install](https://plugins.emdashcms.com/plugins/@handyplugins.co/automations)*
 - [Auto Unpublish Posts (Peachfin)](https://plugins.emdashcms.com/plugins/@peachfinthemes.com/auto-unpublish-posts) - Unpublishes, trashes, or retags posts on a date, with email alerts. *Admin install*
@@ -596,7 +614,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-vibe-editor](https://www.npmjs.com/package/emdash-vibe-editor) - Front-end "vibe editing" for EmDash: click text and images on the live site and edit them with AI.
 - [jdevalk/skills](https://github.com/jdevalk/skills) - Multi-agent skill bundle covering EmDash plugins, Astro integration, WordPress migration, and SEO.
 - [LLMs.txt Publisher (`@agenticecom.net/llms-txt`)](https://plugins.emdashcms.com/plugins/@agenticecom.net/llms-txt) - Generates an `llms.txt` index and companion Markdown pages to help AI agents navigate published site content. *Admin install*
-- [lynx-emdash](https://github.com/realmag777/lynx-emdash) - Bulk content editor and AI-agent tools for EmDash.
+- [lynx-emdash](https://github.com/realmag777/lynx-emdash) - Bulk content editor and AI-agent tools for EmDash. *[Admin install](https://plugins.emdashcms.com/plugins/@realmag777.com/lynx)*
 - [migrate-site-skill](https://github.com/Iceberg-Media/migrate-site-skill) - AI agent skill scaffold for converting legacy sites into Astro + EmDash.
 - [n8n-nodes-emdash](https://github.com/BlackSwampAI/n8n-nodes-emdash) - Community n8n nodes for automating publishing workflows and managing EmDash collections. ([npm](https://www.npmjs.com/package/@blackswampai/n8n-nodes-emdash))
 - [Tracy](https://github.com/TracyHQ/tracy) - AI agent that edits running EmDash, WordPress, and Joomla sites through natural language, with diff review and rollback. ([Website](https://tracy.ai)) *External account*
