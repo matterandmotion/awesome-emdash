@@ -23,6 +23,7 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
+import urllib.parse
 import urllib.request
 
 REGISTRY_BASE = "https://plugins.emdashcms.com"
@@ -58,9 +59,9 @@ def crawl_registry_paths(max_pages=100):
 TODAY = dt.date.today()
 INACTIVE_DAYS = 182
 
-# Sections whose entries are installable software. Official, documentation, article, and showcase sections are not labeled.
+# Sections whose entries are installable software. Documentation, article, and showcase sections are not labeled.
 LABELED_SECTIONS = {
-    "Community Themes", "Starter Kits & Theme Tools",
+    "Community Themes", "Starter Kits & Theme Tools", "Official Plugins",
     "SEO & Discovery", "Analytics", "Email & Newsletters", "Notifications & Chat", "Forms, Surveys & CRM",
     "Commerce & Payments", "Memberships & Courses", "Authentication & Access Control", "Security & Site Protection",
     "Accessibility & Privacy", "Translation & Languages", "Media & Images", "Editor & Content Blocks", "Site Features",
@@ -305,6 +306,68 @@ def fetch_registry_page(path):
                   "license": lic.group(1) if lic else None, "hosts": hosts}
 
 
+AGGREGATOR = "https://registry.emdashcms.com/xrpc/com.emdashcms.experimental.aggregator."
+
+
+def aggregator(method, **params):
+    q = urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
+    return fetch_json(f"{AGGREGATOR}{method}?{q}", timeout=30)
+
+
+def registry_candidates(readme_text, ignore):
+    """Registry plugins not in the list that meet the "shipped and open" rule (CONTRIBUTING.md):
+    a public GitHub repo (verified) and 2+ releases. Beta channels and ignored keys are skipped."""
+    pkgs, cursor = [], None
+    while True:
+        page = aggregator("searchPackages", q="", limit=100, cursor=cursor)
+        pkgs += page.get("packages", [])
+        cursor = page.get("cursor")
+        if not cursor or not page.get("packages"):
+            break
+    low = readme_text.lower()
+    listed = set(re.findall(r"https://plugins\.emdashcms\.com/plugins/(@[^/\s)]+/[^/\s)#?]+)", low))
+    listed_repos = set(re.findall(r"https://github\.com/([\w.-]+/[\w.-]+)", low))
+    repo_of_pkg = {}
+    for p in pkgs:
+        ext = ((p.get("profile") or {}).get("extensions") or {}).get("com.emdashcms.experimental.package.profileExtension") or {}
+        m = re.match(r"https://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$", (ext.get("repository") or "").strip())
+        repo_of_pkg[id(p)] = f"{m.group(1)}/{m.group(2)}" if m else None
+    shared = {}
+    for r in repo_of_pkg.values():
+        if r:
+            shared[r.lower()] = shared.get(r.lower(), 0) + 1
+    pre = []
+    for p in pkgs:
+        prof = p.get("profile") or {}
+        key = f"@{p.get('handle')}/{p['slug']}".lower()
+        name = prof.get("name") or p["slug"]
+        repo = repo_of_pkg[id(p)]
+        if key in listed or key in ignore or "(beta)" in name.lower() or p["slug"].endswith("-beta") or not repo:
+            continue
+        if repo.lower() in listed_repos and shared[repo.lower()] == 1:  # listed through its own repository
+            continue
+        pre.append({"key": key, "name": name, "url": f"{REGISTRY_BASE}/plugins/{key}", "repo": repo,
+                    "description": prof.get("description") or "", "did": p["did"], "slug": p["slug"]})
+
+    def count_releases(c):
+        try:
+            return len(aggregator("listReleases", did=c["did"], package=c["slug"], limit=100).get("releases", []))
+        except Exception:
+            return 0
+    with ThreadPoolExecutor(8) as pool:
+        for c, n in zip(pre, pool.map(count_releases, pre)):
+            c["releases"] = n
+    pre = [c for c in pre if c["releases"] >= 2]
+    alive = set()
+    repos = sorted({c["repo"] for c in pre})
+    for i in range(0, len(repos), 40):
+        batch = repos[i:i + 40]
+        parts = [f'r{j}: repository(owner:"{r.split("/")[0]}", name:"{r.split("/")[1]}") {{ nameWithOwner isArchived }}' for j, r in enumerate(batch)]
+        data = gh_graphql("query{" + " ".join(parts) + "}")
+        alive |= {r for j, r in enumerate(batch) if data.get(f"r{j}") and not data[f"r{j}"].get("isArchived")}
+    return sorted((c for c in pre if c["repo"] in alive), key=lambda c: c["name"].lower())
+
+
 # ------------------------------------------------------------------ main
 def main():
     ap = argparse.ArgumentParser()
@@ -312,9 +375,15 @@ def main():
     ap.add_argument("--out", default="health-report.md", help="full report (Markdown)")
     ap.add_argument("--json", default="health.json", help="proposed labels, read by apply_labels.py")
     ap.add_argument("--attention", default="attention.md", help="written only when something needs a person")
+    ap.add_argument("--ignore", default=".github/health-ignore.txt", help="registry keys never to suggest (one per line, # comments)")
     args = ap.parse_args()
 
     entries = parse_entries(args.readme)
+    ignore = set()
+    if os.path.exists(args.ignore):
+        ignore = {l.split("#")[0].strip().lower() for l in open(args.ignore, encoding="utf-8")} - {""}
+    candidates = registry_candidates(open(args.readme, encoding="utf-8").read(), ignore)
+    print(f"{len(candidates)} registry plugins newly meet the listing rule", file=sys.stderr)
     print(f"{len(entries)} entries in labeled sections", file=sys.stderr)
 
     paths = crawl_registry_paths()
@@ -459,6 +528,7 @@ def main():
     json.dump({"generated": TODAY.isoformat(), "entries": results,
                "attention": [{"name": e["name"], "url": e["url"], "issue": msg} for e, msg in attention],
                "notices": [{"name": e["name"], "url": e["url"], "issue": msg} for e, msg in notices],
+               "registry_candidates": candidates,
                "ranges_seen": sorted(ranges_seen)}, open(args.json, "w"), indent=1)
     counts = {}
     for r in results:
@@ -466,11 +536,13 @@ def main():
             counts[l] = counts.get(l, 0) + 1
     md = [f"# Proposed labels ({TODAY.isoformat()})", "",
           "Generated by `.github/scripts/health.py`.", "",
-          f"Entries checked: {len(results)} (software sections only; official, docs, article, and showcase sections are not labeled).", ""]
+          f"Entries checked: {len(results)} (software sections only; docs, article, and showcase sections are not labeled).", ""]
     md += [f"- **{k}**: {v}" for k, v in sorted(counts.items())]
     md += [f"- **No label**: {sum(1 for r in results if not r['labels'])}", "",
            "## Needs attention", ""]
     md += [f"- {e['name']}: {msg}" for e, msg in attention] or ["- Nothing."]
+    md += ["", "## Registry plugins that meet the listing rule", ""]
+    md += [f"- [{c['name']}]({c['url']}) ({c['releases']} releases, https://github.com/{c['repo']}): {c['description']}" for c in candidates] or ["- None."]
     md += ["", "## For information", ""]
     md += [f"- {e['name']}: {msg}" for e, msg in notices] or ["- Nothing."]
     md += ["", "## Proposed labels by section", "",
@@ -484,11 +556,17 @@ def main():
         md.append(f"| {cell(r['name'])} | {', '.join(r['labels']) or '-'} | {cell('; '.join(r['evidence']))} | "
                   f"{cell('; '.join(r['notes']))} | {cell(r['paid_service_hint'])} |")
     open(args.out, "w", encoding="utf-8").write("\n".join(md) + "\n")
-    if attention:
-        lines = [f"The {TODAY.isoformat()} health check found entries that need a person:", ""]
-        lines += [f"- [{e['name']}]({e['url']}): {msg}" for e, msg in attention]
+    if attention or candidates:
+        lines = [f"The {TODAY.isoformat()} health check found things that need a person.", ""]
+        if attention:
+            lines += ["**Entries to fix**", ""] + [f"- [{e['name']}]({e['url']}): {msg}" for e, msg in attention] + [""]
+        if candidates:
+            lines += ["**Registry plugins that now meet the listing rule** (public repo + 2+ releases). Add each one to its section, "
+                      "or add its key to `.github/health-ignore.txt` to stop suggesting it.", ""]
+            lines += [f"- [{c['name']}]({c['url']}) `{c['key']}` ({c['releases']} releases, [source](https://github.com/{c['repo']})): "
+                      f"{c['description']}" for c in candidates]
         open(args.attention, "w", encoding="utf-8").write("\n".join(lines) + "\n")
-    print(json.dumps(counts), f"attention={len(attention)}", file=sys.stderr)
+    print(json.dumps(counts), f"attention={len(attention)}", f"candidates={len(candidates)}", file=sys.stderr)
 
 
 if __name__ == "__main__":

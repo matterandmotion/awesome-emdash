@@ -1,0 +1,3 @@
+# Registry plugins the monthly health check should not suggest, one key (@handle/slug) per line, with the reason.
+@dashcommerce.bsky.social/dashcommerce   # "DashCommerce Setup": a setup guide for DashCommerce, which is already listed
+@plugins.emdashcms.com/marketplace-test  # registry test fixture
