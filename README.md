@@ -153,7 +153,6 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 - [sk-personal-website](https://github.com/therealsamyak/sk-personal-website) - Developer portfolio and blog powered by EmDash.
 - [suntory-n-water.com](https://suntory-n-water.com) - Personal tech blog powered by EmDash CMS and Astro. ([Source Code](https://github.com/Suntory-N-Water/sui-blog))
 - [theweekendprojects.com](https://theweekendprojects.com) - Official site and blog for The Weekend Projects running on EmDash CMS, Astro, and Cloudflare Workers. ([Source Code](https://github.com/theweekendprojects/landing-page))
-- [Tony Ciencia](https://github.com/tinychef/tonyciencia-blog) - Official bilingual science and editorial blog running on Astro 6 + EmDash CMS + Cloudflare Workers.
 - [v5.satooru.me](https://github.com/SatooRu65536/v5.satooru.me) - Personal profile site built on the official EmDash Cloudflare portfolio template (source only; the live domain is currently offline).
 - [yansir-repo/emdash-blog](https://github.com/yansir-repo/emdash-blog) - Chinese B2B-inquiry blog migrated from Next.js to EmDash on Astro and Cloudflare.
 
@@ -181,7 +180,7 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 
 *Designs built for a particular kind of site: blogs, publications, restaurants, shops, portfolios, and more.*
 
-- [Bravada for Astro](https://github.com/vhscom/emdash-theme-bravada) - Astro + EmDash port of Cryout Creations' Bravada magazine and editorial WordPress theme. *Pre-1.0*
+- [Bravada for Astro](https://github.com/vhscom/emdash-theme-bravada) - Astro + EmDash port of Cryout Creations' Bravada magazine and editorial WordPress theme.
 - [DashCommerce Starter](https://github.com/emdashCommerce/starter) - Official Astro + EmDash e-commerce storefront starter template for `@dashcommerce/core`. ([Live Demo](https://demo.dashcommerce.dev))
 - [DinkusKit Marketing Starter](https://github.com/dinkuskit/template-marketing) - Marketing site starter, built with Astro.
 - [DinkusKit Services Starter](https://github.com/dinkuskit/template-services) - Starter site for a services business, built with Astro.
@@ -216,7 +215,7 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 - [compose-cli](https://github.com/Compose-Project/compose-cli) - Command-line scaffolding tool for the Compose blank template.
 - [emdash-admin-theme-classic](https://github.com/marks-zyz/emdash-admin-theme-classic) - Classic `wp-admin` design token and layout geometry theme for the EmDash admin panel without core patching. ([npm](https://www.npmjs.com/package/emdash-admin-theme-classic))
 - [emdash-easy-setup](https://github.com/kwonq10/emdash-easy-setup) - Beginner-oriented Claude Code skill for trying EmDash locally on Windows (Japanese). *External account*
-- [emdash-railway](https://github.com/aimranov27/emdash-railway) - Railway deployment starter template for EmDash CMS backed by PostgreSQL, featuring a locked setup wizard and automated tested updates. *External account*
+- [emdash-railway](https://github.com/railhost/emdash-railway) - Railway deployment starter template for EmDash CMS backed by PostgreSQL, featuring a locked setup wizard and automated tested updates. *External account*
 - [emdash-template-switcher](https://github.com/pk1983/emdash-template-switcher) - Admin-switchable site templates using an interactive CLI.
 - [`@wptom/cms-emdash`](https://www.npmjs.com/package/@wptom/cms-emdash) - Content loader and seed generator mapping EmDash collections, fields, and block types to WPTom Astro templates.
 
@@ -338,7 +337,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-forms-builder](https://github.com/hassantafreshi/emdash-forms-builder) - Drag-and-drop form creator with custom validation rules and field types. *Inactive*
 - [emdash-freeform](https://github.com/solspace/emdash-freeform) - Form creation suite for multi-step workflows. *[Admin install](https://plugins.emdashcms.com/plugins/@solspace.com/freeform)*
 - [emdash-inbox](https://github.com/proverbiallemon/emdash-inbox) - Admin mailbox UI for reviewing and responding to form submissions directly in EmDash.
-- [emdash-plugin-contact-form (murai-sketch)](https://github.com/murai-sketch/emdash-plugin-contact-form) - Sandboxed Japanese contact form with spam defense, storage, notifications, auto-replies, and retention cleanup.
+- [emdash-plugin-contact-form (murai-sketch)](https://github.com/murai-sketch/emdash-plugin-contact-form) - Japanese contact form with spam defense, storage, notifications, auto-replies, and retention cleanup. *[Admin install](https://plugins.emdashcms.com/plugins/@fatehack.bsky.social/contact-form)*
 - [Forms (alpineux)](https://plugins.emdashcms.com/plugins/@alpineux.bsky.social/forms) - Admin-built or custom contact forms with email delivery and stored messages. *Admin install*
 - [Forms (`@netdollar.dev/forms`)](https://plugins.emdashcms.com/plugins/@netdollar.dev/forms) - Contact forms, surveys, and multi-step forms with conditional logic, entry management, CSV export, and email alerts. ([Source](https://github.com/charl-kruger/emdash-forms)) *Admin install*
 - [`@gatilab/emdash-core-forms`](https://www.npmjs.com/package/@gatilab/emdash-core-forms) - HTML-first forms plugin (port of WordPress Core Forms) with AJAX and no-JS submission, Turnstile spam protection, email/webhook actions, and a submissions inbox.
@@ -354,7 +353,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 *Sell products, take payments, and handle orders and shipping.*
 
 - [Carte](https://github.com/foreztgump/carte) - Restaurant commerce plugin family for EmDash featuring digital menus, table reservations, and Stripe online ordering. *Pre-1.0*
-- [Coffer (formerly EmDash-MoneroPay)](https://github.com/dwightsabeast/coffer) - Privacy-focused cryptocurrency payment plugin accepting Monero. Work in progress — not yet ready to take real payments.
+- [Coffer (formerly EmDash-MoneroPay)](https://github.com/dwightsabeast/coffer) - Privacy-focused cryptocurrency payment plugin accepting Monero. Work in progress — not yet ready to take real payments. *[Admin install](https://plugins.emdashcms.com/plugins/@dwightsabeast.tngl.sh/coffer)*
 - [Coldtill Crypto Payments](https://github.com/Coldtill/emdash-crypto-payment-gateway) - Accepts USDT, USDC, BTC, ETH, SOL and 200+ coins directly to the merchant's own wallets. ([DashCommerce gateway](https://github.com/Coldtill/dashcommerce-crypto-payment-gateway)) *[Admin install](https://plugins.emdashcms.com/plugins/@coldtill.com/coldtill) · External account*
 - [DashCommerce](https://github.com/emdashCommerce/dashcommerce) - WooCommerce-equivalent commerce plugin for EmDash on Cloudflare Workers and D1. ([npm](https://www.npmjs.com/package/@dashcommerce/core))
 - [dashcommerce-mercadopago](https://github.com/Jorguitouy/dashcommerce-mercadopago) - Mercado Pago (Checkout Pro) payment gateway provider for DashCommerce supporting Latin American storefronts. *External account*
@@ -366,7 +365,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-mika](https://github.com/bnomei/emdash-mika) - Agent-ready commerce primitives, cart state, digital downloads, and WebMCP storefront tools for EmDash. ([npm](https://www.npmjs.com/package/@bnomei/emdash-mika))
 - [emdash-plugin-flutterwave](https://github.com/alexasomba/emdash-plugin-flutterwave) - Sandboxed Flutterwave payment plugin. *External account*
 - [emdash-plugin-medusa](https://github.com/BlackSwampAI/emdash-plugin-medusa) - Native EmDash CMS plugin for live Medusa v2 commerce product references.
-- [emdash-plugin-paystack](https://github.com/alexasomba/emdash-plugin-paystack) - Sandboxed Paystack payment plugin for African markets. *External account*
+- [emdash-plugin-paystack](https://github.com/alexasomba/emdash-plugin-paystack) - Paystack payment plugin for African markets. *[Admin install](https://plugins.emdashcms.com/plugins/@alexasomba.bsky.social/paystack-payments) · External account*
 - [emdash-plugin-zarinpal](https://github.com/taleghanidev/emdash-plugin-zarinpal) - Zarinpal (Iran) payment gateway with payment links, server checkout, and verified callbacks on Workers and Node.js. *External account*
 - [emdash-stripe-checkout](https://github.com/ecommerceave/emdash-stripe-checkout) - Stripe Checkout payment integration for EmDash stores. *[Admin install](https://plugins.emdashcms.com/plugins/@ecommerceave.com/emdash-stripe-checkout) · External account*
 - [Moksa Commerce Core](https://plugins.emdashcms.com/plugins/@moksaweb.com/moksa-commerce-core) - Base of the Moksa suite: products, cart, checkout, orders, and stock holds. The wider suite adds ECPay, NewebPay, PAYUNi, SmilePay, PayNow, PChomePay, SHOPLINE, Amego e-invoices, LINE login and messaging, loyalty, affiliates, bookings and group buys, and Meta/GA4 feeds. ([Self-hosted packs on npm](https://www.npmjs.com/package/@moksa/commerce-pack-all), [`npm create @moksa/shop`](https://www.npmjs.com/package/@moksa/create-shop)) *Admin install*
@@ -416,9 +415,9 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 - [accessibility-toolkit](https://github.com/susheel250/accessibility-toolkit) - WCAG 2.2 AA and Section 508 accessibility widget for EmDash.
 - [Cookie Consent (`@desidashlab.bsky.social/cookie-consent`)](https://plugins.emdashcms.com/plugins/@desidashlab.bsky.social/cookie-consent) - GDPR cookie consent banner with category-level blocking, Google Consent Mode support, and consent audit logging. ([Source](https://github.com/desidashlab/emdash-cookie-consent)) *Admin install*
+- [emdash-c15t](https://github.com/theweekendprojects/emdash-c15t) - Per-site GDPR/TDDDG cookie consent using the c15t banner, with consent proof stored in the site's own D1.
 - [emdash-plugin-a11y](https://github.com/Full-Stack-Tech/emdash-plugin-a11y) - WCAG 2.2 AA accessibility auditing that reports contrast, structure, and media issues directly in the admin editor. *Pre-1.0*
-- [emdash-plugin-cookie-consent](https://github.com/adrianoamalfi/emdash-plugin-cookie-consent) - Customizable GDPR/CCPA cookie consent banner with category-level opt-in, theming, and an admin settings panel. *Pre-1.0*
-- [emdash-privacy](https://github.com/theweekendprojects/emdash-privacy) - Per-site GDPR/TDDDG cookie consent using the c15t banner, with consent proof stored in the site's own D1.
+- [emdash-plugin-cookie-consent](https://github.com/adrianoamalfi/emdash-plugin-cookie-consent) - Customizable GDPR/CCPA cookie consent banner with category-level opt-in, theming, and an admin settings panel. *Pre-1.0 · Inactive*
 - [EmPrivacy](https://github.com/EmPlugins/EmPrivacy) - Cookie consent banner, gated third-party embeds, and privacy notices tailored for GDPR, CCPA, and CIPA compliance. ([npm](https://www.npmjs.com/package/@emplugins/emprivacy))
 - [Image Alt Text Manager (`@agenticecom.net/media-alt-text-queue`)](https://plugins.emdashcms.com/plugins/@agenticecom.net/media-alt-text-queue) - Audits the media library and content entries for images missing alt text and provides a queue for adding accessible descriptions. *Admin install*
 - [VCompliance Accessibility Scanner](https://plugins.emdashcms.com/plugins/@veduis.bsky.social/vcompliance) - Automated WCAG 2.2 and ADA scanner (missing alt text, skip links, and more). *Admin install*
@@ -467,7 +466,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-plugin-math](https://github.com/AK-103U/emdash-plugin-math) - Server-rendered LaTeX formula and math equation rendering for EmDash powered by KaTeX.
 - [emdash-plugin-neodb](https://github.com/ann61c/emdash-plugin-neodb) - Embeds NeoDB rich media cards and a books/movies/music shelf in EmDash CMS.
 - [emdash-plugins (interactive-inc)](https://github.com/interactive-inc/emdash-plugins) - Chat-authored `json-render` pages and previews.
-- [emdash-plugin-stl-viewer](https://github.com/ebootheee/emdash-plugin-stl-viewer) - Interactive 3D preview block for STL and 3MF files in Portable Text powered by lazy-loaded Three.js. ([npm](https://www.npmjs.com/package/emdash-plugin-stl-viewer))
+- [emdash-plugin-stl-viewer](https://github.com/ebootheee/emdash-plugin-stl-viewer) - Interactive 3D preview block for STL and 3MF files in Portable Text powered by lazy-loaded Three.js. ([npm](https://www.npmjs.com/package/emdash-plugin-stl-viewer)) *Inactive*
 - [emdash-reading-time](https://github.com/masonjames/emdash-reading-time) - Reusable reading-time badge for long-form content via a `readingTime` Portable Text block and Astro component.
 - [emdash-syntax-highlighter](https://github.com/masonjames/emdash-syntax-highlighter) - Server-side syntax highlighting for Portable Text code blocks in Astro templates. *Inactive*
 - [emdash-table-of-contents](https://github.com/masonjames/emdash-table-of-contents) - Table of contents plugin with Portable Text and Astro component support. *Pre-1.0 · Inactive*
@@ -665,8 +664,8 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 
 *Run EmDash in containers or on your own VPS.*
 
-- [docker-emdash (jstgnkl)](https://github.com/jstgnkl/docker-emdash) - Dockerfile configuration for building self-hosted EmDash images.
-- [EmdashDeploy](https://github.com/web-casa/EmdashDeploy) - Interactive VPS deployment script featuring automated Docker setup, Caddy reverse proxy, and backup utilities. *Inactive*
+- [docker-emdash (jstgnkl)](https://github.com/jstgnkl/docker-emdash) - Dockerfile configuration for building self-hosted EmDash images. *Inactive*
+- [EmdashDeploy](https://github.com/web-casa/EmdashDeploy) - Interactive VPS deployment script featuring automated Docker setup, Caddy reverse proxy, and backup utilities.
 - [emdash-docker (mariandenys)](https://github.com/mariandenys/emdash-docker) - Minimal Docker Compose setup that spins up a full local EmDash blog in three commands. *Pre-1.0 · Inactive*
 - [emdash-docker (rubengmez)](https://github.com/rubengmez/emdash-docker) - Multi-architecture OCI images automatically rebuilt against upstream EmDash releases.
 - [emdash-panel](https://github.com/bitdoze/emdash-panel) - Open-source (MIT) single-VPS hosting panel for EmDash with multi-site management, HTTPS, backups, metrics, and deployments.
