@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions about EmDash itself
+    url: https://github.com/emdash-cms/emdash/discussions
+    about: Ask the EmDash community. This repository is only about the list.
