@@ -1,0 +1,29 @@
+name: Report a problem with an entry
+description: A broken link, wrong information, a wrong label, or an entry that should be removed
+title: "Problem: "
+labels: ["entry-problem"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The entry's name or link
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong
+      options:
+        - Broken link
+        - Outdated or wrong description
+        - Wrong or missing label
+        - Should be removed
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you found, and what it should say instead if you know

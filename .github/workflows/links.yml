@@ -1,0 +1,71 @@
+name: Links
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays, 06:00 UTC
+  pull_request:
+    paths: ["README.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # On pull requests, only the lines the PR adds are checked, so a flaky site elsewhere doesn't block a contribution.
+      - name: Pick what to check
+        id: target
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git diff --unified=0 "origin/${{ github.base_ref }}...HEAD" -- README.md \
+              | grep '^+' | grep -v '^+++' | sed 's/^+//' > links-to-check.md || true
+          else
+            cp README.md links-to-check.md
+          fi
+          echo "lines=$(wc -l < links-to-check.md | tr -d ' ')" >> "$GITHUB_OUTPUT"
+
+      - name: Check links
+        id: lychee
+        if: steps.target.outputs.lines != '0'
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # 403 and 429 are accepted: npm, X, and some news sites refuse automated requests even when the page is fine.
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --max-retries 3
+            --timeout 30
+            --accept 200..=299,403,429
+            --user-agent "Mozilla/5.0 (compatible; awesome-emdash-link-check; +https://github.com/matterandmotion/awesome-emdash)"
+            links-to-check.md
+          output: lychee-report.md
+          fail: false
+
+      - name: Fail the PR check if an added link is broken
+        if: github.event_name == 'pull_request' && steps.lychee.outputs.exit_code != '' && steps.lychee.outputs.exit_code != '0'
+        run: |
+          cat lychee-report.md >> "$GITHUB_STEP_SUMMARY"
+          exit 1
+
+      - name: Find an open broken-links issue
+        id: issue
+        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != '0'
+        run: echo "number=$(gh issue list --label broken-links --state open --json number --jq '.[0].number')" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Open or update the broken-links issue
+        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != '0'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Broken links report
+          content-filepath: lychee-report.md
+          labels: broken-links
+          issue-number: ${{ steps.issue.outputs.number }}

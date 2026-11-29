@@ -1,0 +1,83 @@
+name: Health check
+
+on:
+  schedule:
+    - cron: "0 7 1 * *" # the 1st of each month, 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Crawls the plugin registry and checks each software entry on GitHub and npm (about two minutes).
+      - name: Check every software entry
+        run: >-
+          python3 .github/scripts/health.py
+          --out "$RUNNER_TEMP/health-report.md"
+          --json "$RUNNER_TEMP/health.json"
+          --attention "$RUNNER_TEMP/attention.md"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Apply label changes to README.md
+        run: >-
+          python3 .github/scripts/apply_labels.py
+          --proposed "$RUNNER_TEMP/health.json"
+          --changes "$RUNNER_TEMP/label-changes.md"
+
+      - name: Keep the full report
+        uses: actions/upload-artifact@v4
+        with:
+          name: health-report
+          path: ${{ runner.temp }}/health-report.md
+
+      - name: Write the PR description
+        run: |
+          {
+            cat "$RUNNER_TEMP/label-changes.md"
+            echo
+            echo "Full report: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} (artifact \`health-report\`)."
+            echo "External account and Paid labels are set by hand and are never changed here."
+          } > "$RUNNER_TEMP/pr-body.md"
+
+      # Opens a PR only when labels changed; reuses the same branch and PR while it's open.
+      - name: Open or update the label PR
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: health/labels
+          delete-branch: true
+          add-paths: README.md
+          commit-message: Update status labels from the monthly health check
+          title: "Health check: label updates"
+          body-path: ${{ runner.temp }}/pr-body.md
+
+      - name: Check for entries that need a person
+        id: attention
+        run: |
+          if [ -s "$RUNNER_TEMP/attention.md" ]; then
+            cp "$RUNNER_TEMP/attention.md" attention.md
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            echo "number=$(gh issue list --label health-check --state open --json number --jq '.[0].number')" >> "$GITHUB_OUTPUT"
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Open or update the health issue
+        if: steps.attention.outputs.found == 'true'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Health check: entries that need a person"
+          content-filepath: attention.md
+          labels: health-check
+          issue-number: ${{ steps.attention.outputs.number }}

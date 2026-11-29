@@ -1,0 +1,49 @@
+name: Suggest a resource
+description: Suggest a plugin, theme, tool, guide, video, or site for the list
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: You can also add it yourself with a pull request. See CONTRIBUTING.md for the format.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The project's repository or homepage
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does
+      description: One or two sentences, in the project's own terms
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Starters & Themes
+        - Plugins
+        - AI & Agents
+        - Developer Tools
+        - Deployment & Hosting
+        - Migrating to EmDash
+        - Learn (articles, tutorials, videos)
+        - What People Build (a site built with EmDash)
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It's built for EmDash, or substantially about it
+          required: true
+        - label: It isn't already in the list
+          required: true
+        - label: It's my own project
