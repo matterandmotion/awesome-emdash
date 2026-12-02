@@ -201,7 +201,7 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 
 - [Astronomic Starter](https://github.com/astronomic-dev/astronomic-starter) - Free Astro + EmDash starter for a small product site. ([Website](https://astronomic.dev/themes/starter))
 - [Bravada for Astro](https://github.com/vhscom/emdash-theme-bravada) - Astro + EmDash port of Cryout Creations' Bravada magazine and editorial WordPress theme.
-- [BuddhaBoard (Confluencia)](https://github.com/Garletz/Confluencia) - Immersive 3D spatial theme for Astro and EmDash.
+- [BuddhaBoard (Confluencia)](https://github.com/Garletz/Confluencia) - Immersive 3D spatial theme for Astro and EmDash. *Inactive*
 - [DashCommerce Starter](https://github.com/emdashCommerce/starter) - Official Astro + EmDash e-commerce storefront starter template for `@dashcommerce/core`. ([Live Demo](https://demo.dashcommerce.dev))
 - [DashCommerce storefront templates (summersmile1984)](https://github.com/summersmile1984/ecommerce-site) - Bilingual (English/Chinese) DashCommerce storefront with Astro SSR, an SSG blog, and one-command backend provisioning.
 - [DinkusKit Marketing Starter](https://github.com/dinkuskit/template-marketing) - Marketing site starter, built with Astro.
@@ -488,7 +488,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [emdash-plugin-cookie-consent](https://github.com/adrianoamalfi/emdash-plugin-cookie-consent) - Customizable GDPR/CCPA cookie consent banner with category-level opt-in, theming, and an admin settings panel. *Pre-1.0 · Inactive*
 - [EmPrivacy](https://github.com/EmPlugins/EmPrivacy) - Cookie consent banner, gated third-party embeds, and privacy notices tailored for GDPR, CCPA, and CIPA compliance. ([npm](https://www.npmjs.com/package/@emplugins/emprivacy))
 - [Image Alt Text Manager (`@agenticecom.net/media-alt-text-queue`)](https://plugins.emdashcms.com/plugins/@agenticecom.net/media-alt-text-queue) - Audits the media library and content entries for images missing alt text and provides a queue for adding accessible descriptions. *Admin install*
-- [Privacy Choices (tagperfect)](https://github.com/tagperfect/emdash-plugin-consent) - Cookie banner, Google Consent Mode v2, consent-gated GTM, GA4, and Meta Pixel, and a consent log.
+- [Privacy Choices (tagperfect)](https://github.com/tagperfect/emdash-plugin-consent) - Cookie banner, Google Consent Mode v2, consent-gated GTM, GA4, and Meta Pixel, and a consent log. *[Admin install](https://plugins.emdashcms.com/plugins/@tagperfect.eu/tp-choices)*
 - [VCompliance Accessibility Scanner](https://plugins.emdashcms.com/plugins/@veduis.bsky.social/vcompliance) - Automated WCAG 2.2 and ADA scanner (missing alt text, skip links, and more). *Admin install*
 
 ### Translation & Languages
