@@ -30,7 +30,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - name: Apply label changes to README.md
+      # Also moves entries still marked Pre-1.0 after Dec 27, 2026 to "Not Yet Updated for 1.x", and back once they allow 1.x.
+      - name: Apply label changes and Pre-1.0 moves to README.md
         run: >-
           python3 .github/scripts/apply_labels.py
           --proposed "$RUNNER_TEMP/health.json"
@@ -51,7 +52,7 @@ jobs:
             echo "External account and Paid labels are set by hand and are never changed here."
           } > "$RUNNER_TEMP/pr-body.md"
 
-      # Opens a PR only when labels changed; reuses the same branch and PR while it's open.
+      # Opens a PR only when the README changed; reuses the same branch and PR while it's open.
       - name: Open or update the label PR
         uses: peter-evans/create-pull-request@v7
         with:

@@ -64,7 +64,7 @@ Several labels share one set of asterisks, separated by ` · `, for example `*[A
 
 ## Keeping the list current
 
-- Entries still marked *Pre-1.0* after **December 27, 2026** move to a "Not Yet Updated for 1.x" section. Update the project to EmDash 1.x and open a pull request to move it back.
+- Entries still marked *Pre-1.0* after **December 27, 2026** move to a "Not Yet Updated for 1.x" section, grouped by the section they came from. Once the project's `package.json` allows EmDash 1.x, the monthly health check moves it back. No pull request is needed.
 - Entries that stay *Inactive* for 12 months or more are removed.
 - Archived or deleted projects are removed, and moved ones are re-pointed.
 - A weekly link check opens an issue when links break.

@@ -69,6 +69,9 @@ LABELED_SECTIONS = {
     "Editorial Workflow & Maintenance", "Agent Tools & Skills", "Community Developer Tools", "Docker & Self-Hosting",
     "Migration & Import Tools",
 }
+# Entries still marked Pre-1.0 after Dec 27, 2026 wait here under "### From <section>" (apply_labels.py moves them).
+# They are checked as part of the section they came from, so they can move back.
+PENDING_SECTION = "Not Yet Updated for 1.x"
 
 # Known outside services, for External account hints (matched case-insensitively as whole words in the entry)
 SERVICES = [
@@ -157,15 +160,20 @@ def admits_v1(rng):
 
 # ------------------------------------------------------------------ README parsing
 def parse_entries(readme):
-    section, out = None, []
+    section, pending, out = None, False, []
     for line in open(readme, encoding="utf-8"):
-        m = re.match(r"^#{2,3} (.+)$", line)
+        m = re.match(r"^(#{2,3}) (.+)$", line)
         if m:
-            section = m.group(1).strip()
+            section = m.group(2).strip()
+            if m.group(1) == "##":
+                pending = section == PENDING_SECTION
+            elif pending and section.startswith("From "):
+                section = section[len("From "):]
             continue
         if section in LABELED_SECTIONS and line.startswith("- ["):
             links = LINK_RE.findall(line)
-            out.append({"section": section, "name": links[0][0], "url": links[0][1], "links": links, "line": line.rstrip("\n")})
+            out.append({"section": section, "pending": pending, "name": links[0][0], "url": links[0][1], "links": links,
+                        "line": line.rstrip("\n")})
     return out
 
 
@@ -520,7 +528,7 @@ def main():
         hosts = sorted({h for u in listed for h in reg_by_url[u]["hosts"]} if listed else set())
         named = [s for s in SERVICES if re.search(rf"(?<![\w.]){re.escape(s)}(?![\w])", e["line"], re.I)]
         paid_hint = ", ".join(named + [f"host {h}" for h in hosts if not any(n.lower() in h for n in named)])
-        results.append({"section": e["section"], "name": e["name"], "url": e["url"], "labels": labels,
+        results.append({"section": e["section"], "pending": e["pending"], "name": e["name"], "url": e["url"], "labels": labels,
                         "evidence": evidence, "notes": notes, "paid_service_hint": paid_hint,
                         "registry_url": listed[0] if listed else None})
 
@@ -549,8 +557,9 @@ def main():
            "*External account hint* lists services named in the entry and hosts a registry plugin may contact. It is for a manual call, not a label.", ""]
     sec = None
     for r in results:
-        if r["section"] != sec:
-            sec = r["section"]
+        title = f"{r['section']} (in {PENDING_SECTION})" if r["pending"] else r["section"]
+        if title != sec:
+            sec = title
             md += ["", f"### {sec}", "", "| Entry | Labels | Evidence | Notes | External account hint |", "| --- | --- | --- | --- | --- |"]
         cell = lambda s: s.replace("|", "/")
         md.append(f"| {cell(r['name'])} | {', '.join(r['labels']) or '-'} | {cell('; '.join(r['evidence']))} | "
