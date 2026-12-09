@@ -157,7 +157,6 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 - [gabrielreis.dev](https://gabrielreis.dev) - Digital garden and portfolio of software engineer Gabriel Reis. ([Source Code](https://github.com/gabrielreisn/website))
 - [hypergamerx.com](https://hypergamerx.com) - Video game news and reviews blog. In Spanish. ([Source Code](https://github.com/GunixDev/hypergamerx))
 - [hytech3](https://github.com/hyrorre/hytech3) - Personal tech blog built on the Cloudflare Workers blog template.
-- [jbolabs/sites](https://github.com/jbolabs/sites) - Client marketing sites built with Astro and EmDash on Cloudflare Workers, deployed with Alchemy.
 - [malaysiangeek.com](https://malaysiangeek.com/) - Malaysian technology blog (hardware reviews, tutorials, DIY builds) running on EmDash. ([Source Code](https://github.com/NexzoDev/malaysiangeek-blog))
 - [modern-emdash-cms](https://github.com/EngDawood/modern-emdash-cms) - Bilingual Arabic/English portfolio on EmDash, Cloudflare Workers, and the built-in MCP server.
 - [okinako.dev](https://okinako.dev) - Japanese developer blog on EmDash, by the author of the `emdash-blog-ja` template and the publish-notify plugin.
@@ -214,7 +213,6 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 - [emdash_property_web_builder](https://github.com/RealEstateWebTools/emdash_property_web_builder) - Real estate website builder and property catalog CMS template.
 - [emdash-site-blog-starter](https://github.com/WellDunDun/emdash-site-blog-starter) - Site and blog starter for products, agencies, services, and content-led launches on Cloudflare Workers.
 - [emdash-templates by Majestic Labs](https://github.com/majesticlabs-dev/emdash-templates) - Collection of starter templates for business and agency sites.
-- [emdash-theme-flyleaf](https://github.com/plumbral/emdash-theme-flyleaf) - Minimalist blog theme, documented in English and Chinese. ([Live Demo](https://blog.plumbral.com))
 - [emdash-theme-mainstreet](https://github.com/ecropolis/emdash-theme-mainstreet) - Service-business theme with services, pricing, team, hours, booking CTAs, and the no-code Compass Customizer. *Pre-1.0*
 - [emdash-theme-omarchy](https://github.com/siygle/emdash-theme-omarchy) - Omarchy-inspired blog theme for EmDash featuring Hyprland tiling window aesthetics, a Waybar top bar, and Omarchy color palettes.
 - [emdash-theme-supper](https://github.com/ecropolis/emdash-theme-supper) - Restaurant theme with structured menus, dietary flags, hours, gallery, reviews, and reservation CTAs. *Pre-1.0*
