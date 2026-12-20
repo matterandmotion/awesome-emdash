@@ -914,6 +914,7 @@ Plugins add features to your site, and there are two kinds. *Sandboxed* plugins 
 - [How we built collaborative editing in EmDash (EmDash Blog, Nov 17, 2026)](https://emdashcms.com/blog/how-we-built-collaborative-editing) - Deep dive by Noah Pham on the server-side room that saves everyone's edits and the tests that make sure merges don't delete anything.
 - [EmDash 1.6: more from the cache, more room in the editor (EmDash Blog, Nov 23, 2026)](https://emdashcms.com/blog/emdash-1-6) - Release notes by Matt Kane: images and missing pages served from the cache, a hideable editor settings panel, breadcrumbs for nested admin pages, and plugin panels that work on the open draft.
 - [EmDash 1.7: editorial comments, a cleaner dashboard, and scheduled cache purges (EmDash Blog, Dec 1, 2026)](https://emdashcms.com/blog/emdash-1-7) - Release notes by Matt Kane: private editorial comment threads on entries, fields, blocks, and phrases, a Dashboard reshaped for large sites and phones, avatar colors in co-editing and revisions, and scheduled Workers Cache purges on Cloudflare.
+- [EmDash 1.8: a redesigned menu editor, Astro 7.5 support, and manual cache control (EmDash Blog, Dec 15, 2026)](https://emdashcms.com/blog/emdash-1-8) - Release notes by Matt Kane: a redesigned menu editor, Astro 7.5 and `cloudflare.config.ts` support, dark mode image variants in rich text, repeaters, and blocks, manual cache invalidation from the admin, CLI, or REST API, and smaller server bundles with fewer database reads.
 
 ### Reviews & Analyses
 
