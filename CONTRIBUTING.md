@@ -71,6 +71,18 @@ Several labels share one set of asterisks, separated by ` · `, for example `*[A
 
 To report a broken link, a wrong label, or an entry that should be removed, [open an issue](https://github.com/matterandmotion/awesome-emdash/issues/new/choose).
 
+## Using AI tools
+
+This list is maintained with help from AI agents. They search GitHub, npm, and the plugin registry for new projects and draft descriptions, and a maintainer checks and approves every change.
+
+Contributions made with AI tools are welcome on the same terms. Before you open a pull request, check it yourself:
+
+- Every link opens the project it names.
+- The description matches what the project's own README or page says, not what the tool guessed.
+- The labels are right.
+
+If an AI tool wrote most of your pull request, say so (the template has a checkbox for it). Pull requests that no one has checked, such as bulk submissions an agent opens on its own, will be closed.
+
 ## How to submit
 
 1. Fork the repository and create a branch.
