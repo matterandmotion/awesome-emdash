@@ -145,7 +145,7 @@ A map of the EmDash ecosystem: what EmDash can do and what's available for it, f
 
 *Real sites running on EmDash. Many have public source code you can learn from.*
 
-- [ahmetenes.com](https://ahmetenes.com) - Portfolio of photographer Ahmet Enes, built on the Persona Bio theme. In Turkish. ([Source Code](https://github.com/potasyumhidroksit/ahmetenes))
+- [ahmetenes.com](https://ahmetenes.com) - Portfolio of photographer Ahmet Enes, built on the Persona Bio theme. In Turkish.
 - [alxjrvs.com](https://alxjrvs.com) - Personal site of software and agentic engineer Alex Jarvis, on a Cloudflare Worker. ([Source Code](https://github.com/alxjrvs/alxjrvs-dot-com))
 - [balasto](https://github.com/vladyn/balasto) - B2B website built with EmDash and Astro (source only; the live demo is currently offline).
 - [belaroprecision.com](https://belaroprecision.com) - Site of Belaro Precision, a CNC machining shop for OEM parts, with capability pages and quote requests. ([Source Code](https://github.com/samlau0086/belaroprecision-emdashcms))
