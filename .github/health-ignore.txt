@@ -1,3 +1,7 @@
-# Registry plugins the monthly health check should not suggest, one key (@handle/slug) per line, with the reason.
+# Registry listings the monthly health check ignores: it never suggests them and never matches them to an entry
+# (so they never add an Admin install label). One key (@handle/slug) per line, with the reason.
 @dashcommerce.bsky.social/dashcommerce   # "DashCommerce Setup": a setup guide for DashCommerce, which is already listed
 @plugins.emdashcms.com/marketplace-test  # registry test fixture
+@alexasomba.bsky.social/emdashjetpack-link-monitor-scoped  # older allowlist-only variant of EmDash Jetpack Link Monitor, which is listed and mentions it
+@azydeco.com/emdash-plugin-media-rotation-listing          # stub that points to the native Media Rotation plugin (listed from npm); not installable from the admin
+@infinitnet.bsky.social/cookieless-analytics-companion     # setup guide for the native Cookieless Analytics plugin (listed from npm); not the plugin itself
