@@ -383,7 +383,7 @@ def main():
     ap.add_argument("--out", default="health-report.md", help="full report (Markdown)")
     ap.add_argument("--json", default="health.json", help="proposed labels, read by apply_labels.py")
     ap.add_argument("--attention", default="attention.md", help="written only when something needs a person")
-    ap.add_argument("--ignore", default=".github/health-ignore.txt", help="registry keys never to suggest (one per line, # comments)")
+    ap.add_argument("--ignore", default=".github/health-ignore.txt", help="registry keys never to suggest or match to an entry (one per line, # comments)")
     args = ap.parse_args()
 
     entries = parse_entries(args.readme)
@@ -400,6 +400,8 @@ def main():
     reg_by_url = {info["url"]: info for info in reg.values()}
     reg_by_repo = {}
     for info in reg.values():
+        if info["url"].split("/plugins/", 1)[-1] in ignore:
+            continue  # ignored listings, such as a stub that points to a native plugin, never match an entry
         if info["source"] and info["source"].startswith("github.com/"):
             reg_by_repo.setdefault(info["source"][len("github.com/"):].lower(), []).append(info)
     print(f"{len(reg)} registry plugins", file=sys.stderr)
@@ -465,6 +467,7 @@ def main():
                 notices.append((e, f"its {e['repo_found']} links a missing or private repo ({e['repo']}); treated as no source"))
             else:
                 attention.append((e, f"GitHub repo not found or private: {e['repo']}"))
+                continue  # a broken link, not closed source: leave its labels alone until a person fixes or removes it
         elif e.get("repo_found"):
             notes.append(f"source on {e['repo_found']}, add link: https://github.com/{e['repo']}")
         if info:
